@@ -1,0 +1,1892 @@
+{
+  "meta": {
+    "model": "qwen-q4",
+    "started": "2026-12-20T18:49:39.736558+00:00",
+    "platform": "Windows",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu": 16,
+    "ram_mib": 16087,
+    "hourly_usd": 0.25,
+    "repeats": 2,
+    "engine": "llama.cpp",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 610.78",
+    "device": "Vulkan1",
+    "gguf_sha256": "c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+    "quant": "Q4_K_M",
+    "version": "b13550"
+  },
+  "warmup": {
+    "task": -1,
+    "latency_ms": 1870.446,
+    "text": "The primary color is typically defined as the color that is most commonly used and associated with the most widespread use in everyday life. In the context of color theory, the primary colors are red, yellow, and blue. These colors are often used together to create a wide range of hues and shades.",
+    "tokens": 60,
+    "prompt_tokens": 34,
+    "ttft_ms": 511.3,
+    "itl_ms": 22.944,
+    "chunks": 59,
+    "finish": "stop",
+    "correct": null
+  },
+  "runs": [
+    {
+      "concurrency": 1,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 4.8723,
+        "tokens": 648,
+        "tps": 132.997,
+        "rps": 6.568,
+        "correct": 12,
+        "graded": 24,
+        "usd_per_million": 0.5222,
+        "ttft_ms": {
+          "p50": 33.68,
+          "p95": 88.26,
+          "p99": 89.633
+        },
+        "itl_ms": {
+          "p50": 5.191,
+          "p95": 6.478,
+          "p99": 7.708
+        },
+        "latency_ms": {
+          "p50": 84.562,
+          "p95": 405.145,
+          "p99": 496.6
+        },
+        "cpu_pct": 20.3,
+        "cpu_mib": 10983,
+        "gpu_pct": 66.9,
+        "gpu_mib": 606.0
+      },
+      "host": [
+        [
+          0.257,
+          16.2,
+          10883
+        ],
+        [
+          0.509,
+          15.8,
+          10886
+        ],
+        [
+          0.779,
+          12.6,
+          10904
+        ],
+        [
+          1.05,
+          20.4,
+          10905
+        ],
+        [
+          1.316,
+          18.6,
+          10906
+        ],
+        [
+          1.577,
+          11.8,
+          10904
+        ],
+        [
+          1.833,
+          7.6,
+          10903
+        ],
+        [
+          2.085,
+          17.6,
+          10902
+        ],
+        [
+          2.339,
+          20.4,
+          10921
+        ],
+        [
+          2.607,
+          38.7,
+          10917
+        ],
+        [
+          2.872,
+          31.4,
+          10940
+        ],
+        [
+          3.132,
+          28.9,
+          10960
+        ],
+        [
+          3.395,
+          27.9,
+          10967
+        ],
+        [
+          3.652,
+          30.7,
+          10983
+        ],
+        [
+          3.913,
+          18.0,
+          10974
+        ],
+        [
+          4.164,
+          17.9,
+          10977
+        ],
+        [
+          4.417,
+          17.0,
+          10973
+        ],
+        [
+          4.678,
+          14.6,
+          10972
+        ]
+      ],
+      "gpu": [
+        [
+          0.042,
+          76.0,
+          594.0
+        ],
+        [
+          0.297,
+          76.0,
+          594.0
+        ],
+        [
+          0.553,
+          87.0,
+          598.0
+        ],
+        [
+          0.806,
+          87.0,
+          606.0
+        ],
+        [
+          1.065,
+          81.0,
+          606.0
+        ],
+        [
+          1.33,
+          81.0,
+          598.0
+        ],
+        [
+          1.592,
+          48.0,
+          598.0
+        ],
+        [
+          1.848,
+          48.0,
+          598.0
+        ],
+        [
+          2.101,
+          76.0,
+          598.0
+        ],
+        [
+          2.354,
+          76.0,
+          598.0
+        ],
+        [
+          2.617,
+          61.0,
+          592.0
+        ],
+        [
+          2.871,
+          61.0,
+          592.0
+        ],
+        [
+          3.135,
+          74.0,
+          592.0
+        ],
+        [
+          3.396,
+          74.0,
+          592.0
+        ],
+        [
+          3.653,
+          47.0,
+          592.0
+        ],
+        [
+          3.913,
+          47.0,
+          592.0
+        ],
+        [
+          4.165,
+          71.0,
+          592.0
+        ],
+        [
+          4.417,
+          71.0,
+          597.0
+        ],
+        [
+          4.679,
+          30.0,
+          597.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00024,
+          "task": 12,
+          "latency_ms": 443.605,
+          "text": "A database transaction is a series of operations that are executed together in a single transaction. It involves a series of atomic operations, which means that the operations are performed in a single step and cannot be interrupted or rolled back. The database transaction is committed when all the operations are completed successfully. If any of the operations fail,",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 88.592,
+          "itl_ms": 5.626,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.44393,
+          "task": 2,
+          "latency_ms": 165.539,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 87.989,
+          "itl_ms": 4.984,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.60957,
+          "task": 4,
+          "latency_ms": 117.544,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 49.87,
+          "itl_ms": 5.177,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.72721,
+          "task": 14,
+          "latency_ms": 373.677,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By distributing content across",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 48.96,
+          "itl_ms": 5.148,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.10095,
+          "task": 5,
+          "latency_ms": 69.775,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 43.281,
+          "itl_ms": 4.253,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.17081,
+          "task": 3,
+          "latency_ms": 57.784,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 49.765,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.22867,
+          "task": 1,
+          "latency_ms": 65.634,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 49.46,
+          "itl_ms": 3.931,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.29437,
+          "task": 13,
+          "latency_ms": 364.517,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that the elements are added to the front and removed",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 45.601,
+          "itl_ms": 5.059,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.65895,
+          "task": 2,
+          "latency_ms": 65.552,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 50.776,
+          "itl_ms": 3.589,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.72468,
+          "task": 6,
+          "latency_ms": 36.659,
+          "text": "Red",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 27.643,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.76143,
+          "task": 15,
+          "latency_ms": 369.95,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which helps to reduce the time and cost associated with fixing bugs. Automated tests also help to improve the",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 32.471,
+          "itl_ms": 5.347,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.13148,
+          "task": 14,
+          "latency_ms": 520.409,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By distributing content across",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 11.383,
+          "itl_ms": 8.07,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.65202,
+          "task": 13,
+          "latency_ms": 339.148,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that the elements are added to the front and removed",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 12.363,
+          "itl_ms": 5.162,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.99129,
+          "task": 8,
+          "latency_ms": 141.263,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 70.748,
+          "itl_ms": 5.452,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.13266,
+          "task": 10,
+          "latency_ms": 87.541,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 63.901,
+          "itl_ms": 6.015,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.22032,
+          "task": 5,
+          "latency_ms": 56.581,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 15.901,
+          "itl_ms": 6.728,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.277,
+          "task": 3,
+          "latency_ms": 47.209,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 35.89,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.32433,
+          "task": 4,
+          "latency_ms": 89.571,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 16.023,
+          "itl_ms": 5.576,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.41406,
+          "task": 0,
+          "latency_ms": 102.785,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 57.208,
+          "itl_ms": 5.561,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.51696,
+          "task": 9,
+          "latency_ms": 44.698,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 24.345,
+          "itl_ms": 5.29,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.56175,
+          "task": 1,
+          "latency_ms": 39.771,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 18.144,
+          "itl_ms": 5.387,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.60164,
+          "task": 8,
+          "latency_ms": 86.835,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 16.91,
+          "itl_ms": 5.52,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.68858,
+          "task": 15,
+          "latency_ms": 360.607,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which helps to reduce the time and cost associated with fixing bugs. Automated tests also help to improve the",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 32.402,
+          "itl_ms": 5.206,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 4.04926,
+          "task": 11,
+          "latency_ms": 115.451,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 90.1,
+          "itl_ms": 4.217,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.16478,
+          "task": 0,
+          "latency_ms": 68.558,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 31.031,
+          "itl_ms": 5.563,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.2334,
+          "task": 7,
+          "latency_ms": 41.214,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 26.365,
+          "itl_ms": 5.053,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.27474,
+          "task": 6,
+          "latency_ms": 25.17,
+          "text": "Red",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 15.177,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.29997,
+          "task": 7,
+          "latency_ms": 48.881,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 34.89,
+          "itl_ms": 4.796,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.34891,
+          "task": 10,
+          "latency_ms": 82.289,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 64.53,
+          "itl_ms": 4.458,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.43129,
+          "task": 12,
+          "latency_ms": 357.878,
+          "text": "A database transaction is a series of operations that are executed together in a single transaction. It involves a series of atomic operations, which means that the operations are performed in a single step and cannot be interrupted or rolled back. The database transaction is committed when all the operations are completed successfully. If any of the operations fail,",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 16.906,
+          "itl_ms": 5.404,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 4.7893,
+          "task": 11,
+          "latency_ms": 49.408,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 17.01,
+          "itl_ms": 4.897,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.8388,
+          "task": 9,
+          "latency_ms": 33.392,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 17.32,
+          "itl_ms": 3.974,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "concurrency": 2,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 3.1528,
+        "tokens": 648,
+        "tps": 205.528,
+        "rps": 10.15,
+        "correct": 12,
+        "graded": 24,
+        "usd_per_million": 0.3379,
+        "ttft_ms": {
+          "p50": 36.857,
+          "p95": 82.975,
+          "p99": 88.416
+        },
+        "itl_ms": {
+          "p50": 6.77,
+          "p95": 10.922,
+          "p99": 11.963
+        },
+        "latency_ms": {
+          "p50": 101.025,
+          "p95": 548.79,
+          "p99": 588.601
+        },
+        "cpu_pct": 22.6,
+        "cpu_mib": 10977,
+        "gpu_pct": 52.5,
+        "gpu_mib": 597.0
+      },
+      "host": [
+        [
+          0.257,
+          17.3,
+          10977
+        ],
+        [
+          0.523,
+          16.1,
+          10956
+        ],
+        [
+          0.791,
+          27.7,
+          10908
+        ],
+        [
+          1.044,
+          19.3,
+          10917
+        ],
+        [
+          1.295,
+          21.5,
+          10900
+        ],
+        [
+          1.553,
+          19.8,
+          10899
+        ],
+        [
+          1.816,
+          18.2,
+          10890
+        ],
+        [
+          2.07,
+          22.1,
+          10896
+        ],
+        [
+          2.334,
+          31.9,
+          10898
+        ],
+        [
+          2.587,
+          31.3,
+          10879
+        ],
+        [
+          2.847,
+          33.5,
+          10876
+        ],
+        [
+          3.111,
+          13.0,
+          10876
+        ]
+      ],
+      "gpu": [
+        [
+          0.065,
+          30.0,
+          597.0
+        ],
+        [
+          0.32,
+          52.0,
+          596.0
+        ],
+        [
+          0.575,
+          52.0,
+          596.0
+        ],
+        [
+          0.828,
+          63.0,
+          596.0
+        ],
+        [
+          1.081,
+          63.0,
+          597.0
+        ],
+        [
+          1.335,
+          49.0,
+          597.0
+        ],
+        [
+          1.598,
+          74.0,
+          597.0
+        ],
+        [
+          1.86,
+          74.0,
+          597.0
+        ],
+        [
+          2.115,
+          33.0,
+          597.0
+        ],
+        [
+          2.376,
+          33.0,
+          592.0
+        ],
+        [
+          2.636,
+          51.0,
+          592.0
+        ],
+        [
+          2.894,
+          51.0,
+          592.0
+        ],
+        [
+          3.158,
+          57.0,
+          592.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00046,
+          "task": 12,
+          "latency_ms": 528.824,
+          "text": "A database transaction is a process that involves multiple database operations, such as inserting, updating, or deleting data, and it ensures that all the changes made to the data are consistent and can be rolled back if any part of the transaction fails. The transaction is executed in a sequence of steps, where each step is either a",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 80.779,
+          "itl_ms": 7.101,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.00169,
+          "task": 2,
+          "latency_ms": 103.316,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 80.198,
+          "itl_ms": 5.785,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.1051,
+          "task": 4,
+          "latency_ms": 140.171,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 63.184,
+          "itl_ms": 5.797,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.24535,
+          "task": 14,
+          "latency_ms": 487.342,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store copies of your application's content. By distributing the content across multiple servers",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 22.266,
+          "itl_ms": 7.372,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.52941,
+          "task": 5,
+          "latency_ms": 61.362,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 22.97,
+          "itl_ms": 6.353,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.59088,
+          "task": 3,
+          "latency_ms": 47.781,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 31.839,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.63877,
+          "task": 1,
+          "latency_ms": 65.195,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 31.242,
+          "itl_ms": 9.172,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.70406,
+          "task": 13,
+          "latency_ms": 573.194,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and properties.\n\nA queue is a linear data structure that allows elements to be added to the front and removed from the back. It is a Last In, First Out (LIFO) data structure, meaning",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 45.926,
+          "itl_ms": 8.351,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.73279,
+          "task": 2,
+          "latency_ms": 116.227,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 89.654,
+          "itl_ms": 7.036,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.84913,
+          "task": 6,
+          "latency_ms": 46.865,
+          "text": "Red",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 33.51,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.8961,
+          "task": 15,
+          "latency_ms": 459.446,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which can save time and money. Automated tests also help to improve the quality of the code by reducing",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 41.008,
+          "itl_ms": 6.634,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.27738,
+          "task": 14,
+          "latency_ms": 419.006,
+          "text": "Reducing API latency is crucial for ensuring that applications and services can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By distributing",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 33.936,
+          "itl_ms": 6.106,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.35563,
+          "task": 13,
+          "latency_ms": 415.112,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and properties.\n\nA queue is a linear data structure that allows elements to be added to the front and removed from the back. It is a Last In, First Out (LIFO) data structure, meaning",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 24.359,
+          "itl_ms": 6.199,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.69648,
+          "task": 8,
+          "latency_ms": 124.84,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 27.727,
+          "itl_ms": 5.932,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.77081,
+          "task": 10,
+          "latency_ms": 90.957,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 51.856,
+          "itl_ms": 8.598,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.82142,
+          "task": 5,
+          "latency_ms": 98.733,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 26.723,
+          "itl_ms": 12.0,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.86187,
+          "task": 3,
+          "latency_ms": 47.886,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 35.65,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.90984,
+          "task": 4,
+          "latency_ms": 191.125,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 24.373,
+          "itl_ms": 11.864,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.92024,
+          "task": 0,
+          "latency_ms": 134.411,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 85.659,
+          "itl_ms": 6.008,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.05475,
+          "task": 9,
+          "latency_ms": 80.642,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 46.855,
+          "itl_ms": 5.85,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.10137,
+          "task": 1,
+          "latency_ms": 57.859,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 33.108,
+          "itl_ms": 6.428,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.1355,
+          "task": 8,
+          "latency_ms": 143.241,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 42.271,
+          "itl_ms": 7.862,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.15935,
+          "task": 15,
+          "latency_ms": 595.523,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which helps to reduce the time and cost associated with fixing bugs. Automated tests also help to improve the",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 56.106,
+          "itl_ms": 8.553,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.27885,
+          "task": 11,
+          "latency_ms": 65.012,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 30.088,
+          "itl_ms": 5.737,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.34397,
+          "task": 0,
+          "latency_ms": 83.171,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 38.064,
+          "itl_ms": 6.148,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.42724,
+          "task": 7,
+          "latency_ms": 48.091,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 28.327,
+          "itl_ms": 6.131,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.47544,
+          "task": 6,
+          "latency_ms": 57.787,
+          "text": "Red",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 45.838,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.53334,
+          "task": 7,
+          "latency_ms": 53.475,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 31.943,
+          "itl_ms": 6.906,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.58692,
+          "task": 10,
+          "latency_ms": 68.335,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 40.908,
+          "itl_ms": 7.068,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.65535,
+          "task": 12,
+          "latency_ms": 497.271,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data. It consists of a set of operations that are executed in a specific order, and each operation is either committed or rolled back. When a transaction is committed, all the changes made to the database are",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 38.719,
+          "itl_ms": 7.27,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.75498,
+          "task": 11,
+          "latency_ms": 107.264,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 71.566,
+          "itl_ms": 6.007,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.86233,
+          "task": 9,
+          "latency_ms": 60.366,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 32.909,
+          "itl_ms": 7.071,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 4.7935,
+        "tokens": 648,
+        "tps": 135.182,
+        "rps": 6.676,
+        "correct": 12,
+        "graded": 24,
+        "usd_per_million": 0.5137,
+        "ttft_ms": {
+          "p50": 51.3,
+          "p95": 1111.749,
+          "p99": 1225.665
+        },
+        "itl_ms": {
+          "p50": 11.909,
+          "p95": 254.238,
+          "p99": 398.69
+        },
+        "latency_ms": {
+          "p50": 148.398,
+          "p95": 2506.746,
+          "p99": 3137.407
+        },
+        "cpu_pct": 22.5,
+        "cpu_mib": 10897,
+        "gpu_pct": 33.8,
+        "gpu_mib": 605.0
+      },
+      "host": [
+        [
+          0.259,
+          34.1,
+          10880
+        ],
+        [
+          0.525,
+          23.6,
+          10880
+        ],
+        [
+          0.784,
+          15.5,
+          10879
+        ],
+        [
+          1.039,
+          30.1,
+          10886
+        ],
+        [
+          1.305,
+          22.0,
+          10897
+        ],
+        [
+          1.571,
+          34.2,
+          10858
+        ],
+        [
+          1.829,
+          18.8,
+          10854
+        ],
+        [
+          2.084,
+          27.5,
+          10851
+        ],
+        [
+          2.347,
+          23.3,
+          10853
+        ],
+        [
+          2.609,
+          18.4,
+          10853
+        ],
+        [
+          2.861,
+          20.9,
+          10853
+        ],
+        [
+          3.117,
+          18.8,
+          10854
+        ],
+        [
+          3.384,
+          24.4,
+          10856
+        ],
+        [
+          3.649,
+          25.1,
+          10857
+        ],
+        [
+          3.907,
+          11.4,
+          10848
+        ],
+        [
+          4.173,
+          17.4,
+          10847
+        ],
+        [
+          4.428,
+          23.1,
+          10857
+        ],
+        [
+          4.7,
+          16.2,
+          10895
+        ]
+      ],
+      "gpu": [
+        [
+          0.049,
+          57.0,
+          592.0
+        ],
+        [
+          0.305,
+          57.0,
+          592.0
+        ],
+        [
+          0.556,
+          4.0,
+          592.0
+        ],
+        [
+          0.81,
+          4.0,
+          592.0
+        ],
+        [
+          1.07,
+          4.0,
+          592.0
+        ],
+        [
+          1.334,
+          4.0,
+          592.0
+        ],
+        [
+          1.598,
+          52.0,
+          592.0
+        ],
+        [
+          1.86,
+          52.0,
+          591.0
+        ],
+        [
+          2.116,
+          3.0,
+          591.0
+        ],
+        [
+          2.373,
+          3.0,
+          591.0
+        ],
+        [
+          2.624,
+          4.0,
+          591.0
+        ],
+        [
+          2.877,
+          4.0,
+          592.0
+        ],
+        [
+          3.133,
+          42.0,
+          592.0
+        ],
+        [
+          3.386,
+          42.0,
+          592.0
+        ],
+        [
+          3.65,
+          73.0,
+          592.0
+        ],
+        [
+          3.9,
+          73.0,
+          592.0
+        ],
+        [
+          4.156,
+          46.0,
+          592.0
+        ],
+        [
+          4.415,
+          59.0,
+          592.0
+        ],
+        [
+          4.671,
+          59.0,
+          605.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00059,
+          "task": 12,
+          "latency_ms": 3133.601,
+          "text": "A database transaction is a series of operations that are executed together in a single transaction. It involves a series of atomic operations, which means that each operation either succeeds or fails independently. The database transaction ensures that the operations are performed in a consistent and predictable order, and that the results of the operations are consistent with the previous",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 31.926,
+          "itl_ms": 49.224,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.00157,
+          "task": 2,
+          "latency_ms": 1132.908,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 31.636,
+          "itl_ms": 364.63,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.00519,
+          "task": 4,
+          "latency_ms": 1297.187,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 1113.452,
+          "itl_ms": 12.43,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.00906,
+          "task": 14,
+          "latency_ms": 3139.117,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By distributing content across",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 1110.356,
+          "itl_ms": 32.196,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.13455,
+          "task": 5,
+          "latency_ms": 117.12,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 62.121,
+          "itl_ms": 9.605,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.25174,
+          "task": 3,
+          "latency_ms": 70.435,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 50.37,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 1.30247,
+          "task": 1,
+          "latency_ms": 1320.884,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 72.853,
+          "itl_ms": 411.288,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.32226,
+          "task": 13,
+          "latency_ms": 1993.864,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that the elements are added to the front and removed",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 1276.079,
+          "itl_ms": 11.387,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.62344,
+          "task": 2,
+          "latency_ms": 77.238,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 48.721,
+          "itl_ms": 8.473,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.70076,
+          "task": 6,
+          "latency_ms": 63.849,
+          "text": "Red",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 50.637,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.76471,
+          "task": 15,
+          "latency_ms": 705.089,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which can save time and money. Automated tests also help to improve the quality of the code, as",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 60.104,
+          "itl_ms": 10.229,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 3.13428,
+          "task": 14,
+          "latency_ms": 988.175,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By distributing content across",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 28.183,
+          "itl_ms": 15.234,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 3.14827,
+          "task": 13,
+          "latency_ms": 1016.432,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that follows the First-In-First-Out (FIFO) principle. This means that the elements are added to the front and removed",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 36.447,
+          "itl_ms": 15.548,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 3.3162,
+          "task": 8,
+          "latency_ms": 204.53,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 47.898,
+          "itl_ms": 10.425,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.46989,
+          "task": 10,
+          "latency_ms": 116.282,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 50.128,
+          "itl_ms": 16.691,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.52082,
+          "task": 5,
+          "latency_ms": 157.132,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 50.44,
+          "itl_ms": 18.323,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.58627,
+          "task": 3,
+          "latency_ms": 90.77,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 76.372,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.67712,
+          "task": 4,
+          "latency_ms": 251.736,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 80.932,
+          "itl_ms": 12.739,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.67802,
+          "task": 0,
+          "latency_ms": 146.484,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 79.246,
+          "itl_ms": 9.726,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.8246,
+          "task": 9,
+          "latency_ms": 84.461,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 53.151,
+          "itl_ms": 7.325,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.9093,
+          "task": 1,
+          "latency_ms": 116.111,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 66.326,
+          "itl_ms": 13.544,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.92893,
+          "task": 8,
+          "latency_ms": 252.498,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 73.701,
+          "itl_ms": 13.634,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.02551,
+          "task": 15,
+          "latency_ms": 671.419,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which can save time and money. Automated tests also help to improve the quality of the code, as",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 55.274,
+          "itl_ms": 9.776,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 4.12252,
+          "task": 11,
+          "latency_ms": 133.396,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 50.385,
+          "itl_ms": 14.635,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.16479,
+          "task": 0,
+          "latency_ms": 150.312,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 46.523,
+          "itl_ms": 13.019,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.18153,
+          "task": 7,
+          "latency_ms": 72.528,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 50.584,
+          "itl_ms": 7.105,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.25415,
+          "task": 6,
+          "latency_ms": 56.979,
+          "text": "Red",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 34.907,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.25603,
+          "task": 7,
+          "latency_ms": 112.486,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 58.665,
+          "itl_ms": 9.571,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.31128,
+          "task": 10,
+          "latency_ms": 93.673,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 54.713,
+          "itl_ms": 10.323,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.31519,
+          "task": 12,
+          "latency_ms": 478.186,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data. It consists of a set of operations that are executed in a specific order, and each operation is either committed or rolled back. When a transaction is committed, all the changes made to the database are",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 51.962,
+          "itl_ms": 6.734,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 4.36861,
+          "task": 11,
+          "latency_ms": 80.525,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 29.826,
+          "itl_ms": 6.096,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.40502,
+          "task": 9,
+          "latency_ms": 72.092,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 42.145,
+          "itl_ms": 7.673,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

@@ -10,6 +10,7 @@ NAMES = {
     "qwen3": "Ollama · Qwen3 4B · Q4",
     "cpu": "vLLM · Qwen2.5 0.5B · FP32",
     "gpu": "llama.cpp · Qwen2.5 0.5B · Vulkan",
+    "repeat": "llama.cpp · Vulkan repeat",
     "control": "llama.cpp · Qwen2.5 0.5B · CPU",
 }
 
