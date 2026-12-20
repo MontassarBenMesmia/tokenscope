@@ -1,0 +1,24 @@
+name: vLLM deployment
+on: [workflow_dispatch, push]
+permissions:
+  contents: read
+jobs:
+  serve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install requests==2.32.5 psutil==7.0.0
+      - run: lscpu && docker compose --profile cpu up -d vllm
+      - run: |
+          python smoke.py &
+          pid=$!
+          while kill -0 "$pid" 2>/dev/null; do
+            sleep 5
+            if ! docker compose --profile cpu ps --status running --services | grep -q vllm; then exit 1; fi
+          done
+          wait "$pid"
+      - if: failure()
+        run: docker compose --profile cpu logs --tail 80 vllm
+      - if: always()
+        run: docker compose --profile cpu down

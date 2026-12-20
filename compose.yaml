@@ -1,0 +1,28 @@
+services:
+  vllm:
+    image: vllm/vllm-openai-cpu:v0.35.0
+    profiles: [cpu]
+    shm_size: 1gb
+    environment:
+      VLLM_CPU_KVCACHE_SPACE: 1
+      VLLM_CPU_OMP_THREADS_BIND: auto
+      VLLM_CPU_NUM_OF_RESERVED_CPU: 1
+      VLLM_NO_USAGE_STATS: "1"
+      HF_HUB_DISABLE_XET: "1"
+    volumes: [hf:/root/.cache/huggingface]
+    ports: ["127.0.0.1:18080:8000"]
+    command: ["--model","Qwen/Qwen2.5-0.5B-Instruct","--revision","7ae557604adf67be50417f59c2c2f167def9a775","--served-model-name","qwen-cpu","--dtype","float32","--max-model-len","1024","--max-num-seqs","4","--enforce-eager"]
+  ollama:
+    image: ollama/ollama:0.40.22
+    profiles: [baseline]
+    environment:
+      OLLAMA_NUM_PARALLEL: 4
+      OLLAMA_CONTEXT_LENGTH: 1024
+      OLLAMA_MAX_LOADED_MODELS: 1
+      OLLAMA_NO_CLOUD: "true"
+    ports: ["127.0.0.1:11556:11434"]
+    volumes: [weights:/root/.ollama]
+volumes:
+  hf:
+  weights:
+
