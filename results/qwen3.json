@@ -1,0 +1,3717 @@
+{
+  "meta": {
+    "model": "qwen3:4b-instruct",
+    "started": "2026-12-20T18:42:16.709082+00:00",
+    "platform": "Windows",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu": 16,
+    "ram_mib": 16087,
+    "hourly_usd": 0.25,
+    "repeats": 2,
+    "engine": "ollama",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 610.78",
+    "version": "0.40.22",
+    "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+    "quant": "Q4_K_M",
+    "model_vram_bytes": 0
+  },
+  "warmup": {
+    "task": -1,
+    "latency_ms": 8121.333,
+    "text": "Red is a primary color.",
+    "tokens": 7,
+    "prompt_tokens": 13,
+    "ttft_ms": 7737.818,
+    "itl_ms": 52.997,
+    "chunks": 6,
+    "finish": "stop",
+    "correct": null
+  },
+  "runs": [
+    {
+      "concurrency": 1,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 50.7738,
+        "tokens": 614,
+        "tps": 12.093,
+        "rps": 0.63,
+        "correct": 22,
+        "graded": 24,
+        "usd_per_million": 5.7426,
+        "ttft_ms": {
+          "p50": 349.45,
+          "p95": 615.027,
+          "p99": 660.928
+        },
+        "itl_ms": {
+          "p50": 52.615,
+          "p95": 71.119,
+          "p99": 73.316
+        },
+        "latency_ms": {
+          "p50": 590.62,
+          "p95": 4808.514,
+          "p99": 4969.251
+        },
+        "cpu_pct": 64.2,
+        "cpu_mib": 12609,
+        "gpu_pct": 0.0,
+        "gpu_mib": 0.0
+      },
+      "host": [
+        [
+          0.263,
+          73.2,
+          12395
+        ],
+        [
+          0.527,
+          68.0,
+          12400
+        ],
+        [
+          0.783,
+          59.9,
+          12402
+        ],
+        [
+          1.034,
+          55.8,
+          12393
+        ],
+        [
+          1.29,
+          62.9,
+          12396
+        ],
+        [
+          1.547,
+          65.9,
+          12401
+        ],
+        [
+          1.804,
+          82.4,
+          12416
+        ],
+        [
+          2.062,
+          72.5,
+          12426
+        ],
+        [
+          2.319,
+          70.7,
+          12436
+        ],
+        [
+          2.571,
+          71.1,
+          12440
+        ],
+        [
+          2.833,
+          67.6,
+          12441
+        ],
+        [
+          3.089,
+          62.0,
+          12435
+        ],
+        [
+          3.346,
+          60.5,
+          12430
+        ],
+        [
+          3.597,
+          58.5,
+          12431
+        ],
+        [
+          3.853,
+          58.9,
+          12431
+        ],
+        [
+          4.11,
+          57.3,
+          12432
+        ],
+        [
+          4.367,
+          59.4,
+          12431
+        ],
+        [
+          4.624,
+          75.4,
+          12387
+        ],
+        [
+          4.88,
+          82.3,
+          12429
+        ],
+        [
+          5.132,
+          68.5,
+          12437
+        ],
+        [
+          5.388,
+          68.9,
+          12447
+        ],
+        [
+          5.644,
+          75.1,
+          12458
+        ],
+        [
+          5.903,
+          69.8,
+          12454
+        ],
+        [
+          6.159,
+          62.9,
+          12456
+        ],
+        [
+          6.415,
+          69.7,
+          12474
+        ],
+        [
+          6.672,
+          69.9,
+          12483
+        ],
+        [
+          6.93,
+          64.2,
+          12464
+        ],
+        [
+          7.187,
+          60.2,
+          12477
+        ],
+        [
+          7.443,
+          61.3,
+          12477
+        ],
+        [
+          7.7,
+          59.3,
+          12473
+        ],
+        [
+          7.958,
+          61.0,
+          12472
+        ],
+        [
+          8.214,
+          58.8,
+          12477
+        ],
+        [
+          8.471,
+          59.7,
+          12430
+        ],
+        [
+          8.728,
+          71.4,
+          12431
+        ],
+        [
+          8.98,
+          63.9,
+          12426
+        ],
+        [
+          9.236,
+          71.8,
+          12436
+        ],
+        [
+          9.492,
+          66.8,
+          12422
+        ],
+        [
+          9.749,
+          67.5,
+          12424
+        ],
+        [
+          10.006,
+          68.3,
+          12421
+        ],
+        [
+          10.263,
+          66.3,
+          12421
+        ],
+        [
+          10.519,
+          61.4,
+          12419
+        ],
+        [
+          10.771,
+          64.3,
+          12419
+        ],
+        [
+          11.026,
+          58.6,
+          12417
+        ],
+        [
+          11.284,
+          57.8,
+          12412
+        ],
+        [
+          11.541,
+          63.9,
+          12415
+        ],
+        [
+          11.797,
+          58.8,
+          12415
+        ],
+        [
+          12.054,
+          62.3,
+          12420
+        ],
+        [
+          12.315,
+          59.5,
+          12428
+        ],
+        [
+          12.57,
+          61.3,
+          12430
+        ],
+        [
+          12.825,
+          65.2,
+          12434
+        ],
+        [
+          13.082,
+          56.8,
+          12436
+        ],
+        [
+          13.335,
+          65.6,
+          12433
+        ],
+        [
+          13.591,
+          57.1,
+          12433
+        ],
+        [
+          13.846,
+          56.9,
+          12434
+        ],
+        [
+          14.103,
+          59.7,
+          12443
+        ],
+        [
+          14.36,
+          58.3,
+          12442
+        ],
+        [
+          14.619,
+          64.1,
+          12440
+        ],
+        [
+          14.874,
+          62.9,
+          12435
+        ],
+        [
+          15.125,
+          66.5,
+          12462
+        ],
+        [
+          15.381,
+          67.1,
+          12461
+        ],
+        [
+          15.638,
+          62.0,
+          12461
+        ],
+        [
+          15.903,
+          65.5,
+          12456
+        ],
+        [
+          16.159,
+          70.0,
+          12458
+        ],
+        [
+          16.423,
+          77.4,
+          12474
+        ],
+        [
+          16.679,
+          79.0,
+          12480
+        ],
+        [
+          16.931,
+          64.7,
+          12492
+        ],
+        [
+          17.186,
+          63.3,
+          12497
+        ],
+        [
+          17.437,
+          63.6,
+          12499
+        ],
+        [
+          17.693,
+          69.0,
+          12498
+        ],
+        [
+          17.95,
+          60.4,
+          12498
+        ],
+        [
+          18.201,
+          61.1,
+          12500
+        ],
+        [
+          18.457,
+          61.1,
+          12500
+        ],
+        [
+          18.708,
+          58.8,
+          12509
+        ],
+        [
+          18.964,
+          62.6,
+          12515
+        ],
+        [
+          19.221,
+          63.9,
+          12512
+        ],
+        [
+          19.478,
+          53.5,
+          12511
+        ],
+        [
+          19.735,
+          58.8,
+          12511
+        ],
+        [
+          19.992,
+          58.1,
+          12511
+        ],
+        [
+          20.249,
+          64.9,
+          12522
+        ],
+        [
+          20.513,
+          58.8,
+          12520
+        ],
+        [
+          20.77,
+          57.5,
+          12520
+        ],
+        [
+          21.03,
+          61.2,
+          12520
+        ],
+        [
+          21.283,
+          66.9,
+          12519
+        ],
+        [
+          21.534,
+          56.0,
+          12519
+        ],
+        [
+          21.79,
+          64.6,
+          12516
+        ],
+        [
+          22.042,
+          64.0,
+          12516
+        ],
+        [
+          22.293,
+          75.9,
+          12528
+        ],
+        [
+          22.547,
+          82.0,
+          12544
+        ],
+        [
+          22.798,
+          85.7,
+          12554
+        ],
+        [
+          23.054,
+          71.8,
+          12553
+        ],
+        [
+          23.315,
+          72.4,
+          12529
+        ],
+        [
+          23.57,
+          70.9,
+          12536
+        ],
+        [
+          23.825,
+          63.6,
+          12536
+        ],
+        [
+          24.089,
+          57.0,
+          12535
+        ],
+        [
+          24.347,
+          54.7,
+          12548
+        ],
+        [
+          24.603,
+          57.5,
+          12548
+        ],
+        [
+          24.86,
+          56.9,
+          12546
+        ],
+        [
+          25.117,
+          57.3,
+          12546
+        ],
+        [
+          25.368,
+          59.2,
+          12545
+        ],
+        [
+          25.623,
+          57.0,
+          12545
+        ],
+        [
+          25.881,
+          57.6,
+          12542
+        ],
+        [
+          26.138,
+          62.9,
+          12543
+        ],
+        [
+          26.395,
+          57.8,
+          12541
+        ],
+        [
+          26.651,
+          61.5,
+          12540
+        ],
+        [
+          26.903,
+          58.2,
+          12536
+        ],
+        [
+          27.158,
+          58.0,
+          12532
+        ],
+        [
+          27.422,
+          60.3,
+          12531
+        ],
+        [
+          27.678,
+          51.6,
+          12529
+        ],
+        [
+          27.936,
+          55.7,
+          12529
+        ],
+        [
+          28.189,
+          58.3,
+          12538
+        ],
+        [
+          28.443,
+          61.0,
+          12527
+        ],
+        [
+          28.7,
+          58.4,
+          12527
+        ],
+        [
+          28.957,
+          57.5,
+          12526
+        ],
+        [
+          29.214,
+          61.9,
+          12527
+        ],
+        [
+          29.465,
+          57.0,
+          12526
+        ],
+        [
+          29.721,
+          58.8,
+          12527
+        ],
+        [
+          29.978,
+          63.8,
+          12526
+        ],
+        [
+          30.242,
+          66.2,
+          12528
+        ],
+        [
+          30.499,
+          69.5,
+          12524
+        ],
+        [
+          30.762,
+          61.3,
+          12524
+        ],
+        [
+          31.019,
+          59.8,
+          12523
+        ],
+        [
+          31.276,
+          60.9,
+          12522
+        ],
+        [
+          31.533,
+          56.3,
+          12518
+        ],
+        [
+          31.79,
+          65.8,
+          12518
+        ],
+        [
+          32.047,
+          59.4,
+          12513
+        ],
+        [
+          32.299,
+          59.8,
+          12519
+        ],
+        [
+          32.554,
+          63.9,
+          12516
+        ],
+        [
+          32.811,
+          63.2,
+          12510
+        ],
+        [
+          33.068,
+          57.0,
+          12509
+        ],
+        [
+          33.325,
+          59.5,
+          12518
+        ],
+        [
+          33.582,
+          63.0,
+          12520
+        ],
+        [
+          33.833,
+          55.6,
+          12522
+        ],
+        [
+          34.088,
+          61.0,
+          12514
+        ],
+        [
+          34.345,
+          64.8,
+          12506
+        ],
+        [
+          34.603,
+          65.4,
+          12502
+        ],
+        [
+          34.86,
+          60.9,
+          12502
+        ],
+        [
+          35.117,
+          64.1,
+          12504
+        ],
+        [
+          35.374,
+          83.1,
+          12529
+        ],
+        [
+          35.625,
+          74.3,
+          12530
+        ],
+        [
+          35.88,
+          73.4,
+          12543
+        ],
+        [
+          36.131,
+          71.5,
+          12555
+        ],
+        [
+          36.387,
+          69.7,
+          12587
+        ],
+        [
+          36.651,
+          73.3,
+          12599
+        ],
+        [
+          36.902,
+          69.0,
+          12588
+        ],
+        [
+          37.158,
+          70.9,
+          12576
+        ],
+        [
+          37.415,
+          69.7,
+          12598
+        ],
+        [
+          37.672,
+          70.7,
+          12598
+        ],
+        [
+          37.929,
+          80.3,
+          12582
+        ],
+        [
+          38.193,
+          81.2,
+          12582
+        ],
+        [
+          38.45,
+          78.6,
+          12576
+        ],
+        [
+          38.706,
+          72.0,
+          12574
+        ],
+        [
+          38.964,
+          70.4,
+          12572
+        ],
+        [
+          39.22,
+          68.5,
+          12582
+        ],
+        [
+          39.477,
+          71.2,
+          12579
+        ],
+        [
+          39.729,
+          72.4,
+          12584
+        ],
+        [
+          39.984,
+          66.5,
+          12593
+        ],
+        [
+          40.242,
+          70.3,
+          12609
+        ],
+        [
+          40.498,
+          66.7,
+          12590
+        ],
+        [
+          40.762,
+          59.8,
+          12590
+        ],
+        [
+          41.019,
+          76.4,
+          12597
+        ],
+        [
+          41.27,
+          66.3,
+          12599
+        ],
+        [
+          41.526,
+          61.7,
+          12590
+        ],
+        [
+          41.777,
+          62.5,
+          12590
+        ],
+        [
+          42.033,
+          63.5,
+          12590
+        ],
+        [
+          42.291,
+          75.6,
+          12547
+        ],
+        [
+          42.547,
+          65.0,
+          12536
+        ],
+        [
+          42.798,
+          59.1,
+          12536
+        ],
+        [
+          43.054,
+          62.7,
+          12536
+        ],
+        [
+          43.311,
+          63.6,
+          12552
+        ],
+        [
+          43.568,
+          64.7,
+          12549
+        ],
+        [
+          43.835,
+          61.7,
+          12554
+        ],
+        [
+          44.088,
+          63.7,
+          12555
+        ],
+        [
+          44.346,
+          64.0,
+          12554
+        ],
+        [
+          44.603,
+          59.1,
+          12556
+        ],
+        [
+          44.854,
+          63.3,
+          12543
+        ],
+        [
+          45.11,
+          61.2,
+          12555
+        ],
+        [
+          45.373,
+          62.5,
+          12547
+        ],
+        [
+          45.63,
+          56.9,
+          12545
+        ],
+        [
+          45.887,
+          62.4,
+          12551
+        ],
+        [
+          46.144,
+          63.5,
+          12558
+        ],
+        [
+          46.401,
+          58.5,
+          12554
+        ],
+        [
+          46.652,
+          57.2,
+          12551
+        ],
+        [
+          46.908,
+          59.3,
+          12551
+        ],
+        [
+          47.165,
+          62.7,
+          12555
+        ],
+        [
+          47.422,
+          59.2,
+          12554
+        ],
+        [
+          47.679,
+          63.1,
+          12553
+        ],
+        [
+          47.943,
+          60.0,
+          12550
+        ],
+        [
+          48.194,
+          56.6,
+          12551
+        ],
+        [
+          48.449,
+          64.5,
+          12550
+        ],
+        [
+          48.707,
+          61.0,
+          12546
+        ],
+        [
+          48.963,
+          71.8,
+          12544
+        ],
+        [
+          49.22,
+          57.2,
+          12551
+        ],
+        [
+          49.477,
+          60.6,
+          12548
+        ],
+        [
+          49.728,
+          57.9,
+          12548
+        ],
+        [
+          49.984,
+          57.2,
+          12548
+        ],
+        [
+          50.242,
+          63.2,
+          12544
+        ],
+        [
+          50.498,
+          62.9,
+          12533
+        ],
+        [
+          50.754,
+          79.3,
+          12560
+        ]
+      ],
+      "gpu": [
+        [
+          0.75,
+          0.0,
+          0.0
+        ],
+        [
+          1.006,
+          0.0,
+          0.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00033,
+          "task": 12,
+          "latency_ms": 4674.137,
+          "text": "A database transaction is a sequence of operations that are treated as a single, atomic unit of work. All operations within the transaction must either complete successfully together or be rolled back entirely if any operation fails. This ensures data consistency and integrity by preventing partial updates that could leave the database in an inconsistent state. Transactions follow the AC",
+          "tokens": 64,
+          "prompt_tokens": 19,
+          "ttft_ms": 350.327,
+          "itl_ms": 68.625,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 4.67462,
+          "task": 2,
+          "latency_ms": 892.423,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 666.742,
+          "itl_ms": 52.369,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 5.56717,
+          "task": 4,
+          "latency_ms": 1218.576,
+          "text": "4,9,17,22",
+          "tokens": 10,
+          "prompt_tokens": 42,
+          "ttft_ms": 588.059,
+          "itl_ms": 62.613,
+          "chunks": 9,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 6.78585,
+          "task": 14,
+          "latency_ms": 4651.508,
+          "text": "Reducing API latency is crucial for delivering a responsive and efficient user experience. Here are five effective ways to reduce API latency, along with explanations for each:\n\n---\n\n**1. Optimize Caching Strategies**\n\n*Explanation:*  \nCaching stores frequently accessed data in memory or on disk, so the API doesn’t need to",
+          "tokens": 64,
+          "prompt_tokens": 20,
+          "ttft_ms": 393.875,
+          "itl_ms": 67.577,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 11.43744,
+          "task": 5,
+          "latency_ms": 699.133,
+          "text": "13",
+          "tokens": 3,
+          "prompt_tokens": 42,
+          "ttft_ms": 566.878,
+          "itl_ms": 33.633,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 12.13666,
+          "task": 3,
+          "latency_ms": 435.13,
+          "text": "green",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 365.995,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 12.5719,
+          "task": 1,
+          "latency_ms": 600.018,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 31,
+          "ttft_ms": 401.022,
+          "itl_ms": 44.547,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 13.17202,
+          "task": 13,
+          "latency_ms": 4823.068,
+          "text": "Certainly! The difference between a **queue** and a **stack** lies in the **order in which elements are added and removed** — this is known as their **data structure behavior**.\n\nThey both follow different principles of access:\n\n---\n\n### 🔹 Stack: **Last In, First Out (LIFO)**\n\n",
+          "tokens": 64,
+          "prompt_tokens": 22,
+          "ttft_ms": 452.45,
+          "itl_ms": 69.368,
+          "chunks": 63,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 17.99519,
+          "task": 2,
+          "latency_ms": 293.695,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 95.609,
+          "itl_ms": 44.006,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 18.289,
+          "task": 6,
+          "latency_ms": 413.645,
+          "text": "red",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 347.778,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 18.70274,
+          "task": 15,
+          "latency_ms": 4734.97,
+          "text": "Automated tests matter because they significantly improve software development efficiency, reliability, and quality. Unlike manual testing, which is time-consuming and prone to human error, automated tests can execute repeatedly and consistently across different environments and code versions. This enables developers to quickly detect bugs, validate functionality after each code change, and ensure that new",
+          "tokens": 64,
+          "prompt_tokens": 17,
+          "ttft_ms": 348.573,
+          "itl_ms": 69.621,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 23.4378,
+          "task": 14,
+          "latency_ms": 4751.032,
+          "text": "Reducing API latency is crucial for delivering a responsive and efficient user experience. Here are five effective ways to reduce API latency, along with explanations for each:\n\n---\n\n**1. Optimize Caching Strategies**\n\n*Explanation:*  \nCaching stores frequently accessed data in memory or on disk, so the API doesn’t need to",
+          "tokens": 64,
+          "prompt_tokens": 20,
+          "ttft_ms": 405.018,
+          "itl_ms": 68.978,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 28.18894,
+          "task": 13,
+          "latency_ms": 4580.815,
+          "text": "Certainly! The difference between a **queue** and a **stack** lies in the **order in which elements are added and removed** — this is known as their **data structure behavior**.\n\nThey both follow different principles of access:\n\n---\n\n### 🔹 Stack: **Last In, First Out (LIFO)**\n\n",
+          "tokens": 64,
+          "prompt_tokens": 22,
+          "ttft_ms": 92.533,
+          "itl_ms": 71.237,
+          "chunks": 63,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 32.76986,
+          "task": 8,
+          "latency_ms": 651.242,
+          "text": "9.8",
+          "tokens": 4,
+          "prompt_tokens": 36,
+          "ttft_ms": 445.575,
+          "itl_ms": 45.661,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 33.4212,
+          "task": 10,
+          "latency_ms": 483.964,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 27,
+          "ttft_ms": 281.322,
+          "itl_ms": 45.585,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 33.90525,
+          "task": 5,
+          "latency_ms": 228.182,
+          "text": "13",
+          "tokens": 3,
+          "prompt_tokens": 42,
+          "ttft_ms": 90.632,
+          "itl_ms": 34.112,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 34.13356,
+          "task": 3,
+          "latency_ms": 163.346,
+          "text": "green",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 92.655,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 34.29699,
+          "task": 4,
+          "latency_ms": 731.974,
+          "text": "4,9,17,22",
+          "tokens": 10,
+          "prompt_tokens": 42,
+          "ttft_ms": 97.49,
+          "itl_ms": 62.831,
+          "chunks": 9,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 35.02905,
+          "task": 0,
+          "latency_ms": 856.468,
+          "text": "7342",
+          "tokens": 5,
+          "prompt_tokens": 40,
+          "ttft_ms": 564.43,
+          "itl_ms": 55.297,
+          "chunks": 4,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 35.88562,
+          "task": 9,
+          "latency_ms": 581.223,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 371.289,
+          "itl_ms": 47.209,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 36.46696,
+          "task": 1,
+          "latency_ms": 574.246,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 31,
+          "ttft_ms": 366.532,
+          "itl_ms": 46.399,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 37.0413,
+          "task": 8,
+          "latency_ms": 308.146,
+          "text": "9.8",
+          "tokens": 4,
+          "prompt_tokens": 36,
+          "ttft_ms": 96.032,
+          "itl_ms": 47.221,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 37.34957,
+          "task": 15,
+          "latency_ms": 5034.928,
+          "text": "Automated tests matter because they significantly improve software development efficiency, reliability, and quality. Unlike manual testing, which is time-consuming and prone to human error, automated tests can execute repeatedly and consistently across different environments and code versions. This enables developers to quickly detect bugs, validate functionality after each code change, and ensure that new",
+          "tokens": 64,
+          "prompt_tokens": 17,
+          "ttft_ms": 366.651,
+          "itl_ms": 74.085,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 42.38461,
+          "task": 11,
+          "latency_ms": 1000.173,
+          "text": "09:25",
+          "tokens": 6,
+          "prompt_tokens": 47,
+          "ttft_ms": 647.988,
+          "itl_ms": 56.128,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 43.38489,
+          "task": 0,
+          "latency_ms": 375.267,
+          "text": "7342",
+          "tokens": 5,
+          "prompt_tokens": 40,
+          "ttft_ms": 93.785,
+          "itl_ms": 52.862,
+          "chunks": 4,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 43.76025,
+          "task": 7,
+          "latency_ms": 523.051,
+          "text": "22",
+          "tokens": 3,
+          "prompt_tokens": 33,
+          "ttft_ms": 382.242,
+          "itl_ms": 34.932,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 44.28339,
+          "task": 6,
+          "latency_ms": 164.618,
+          "text": "red",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 94.9,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 44.44811,
+          "task": 7,
+          "latency_ms": 235.592,
+          "text": "22",
+          "tokens": 3,
+          "prompt_tokens": 33,
+          "ttft_ms": 95.573,
+          "itl_ms": 34.325,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 44.68379,
+          "task": 10,
+          "latency_ms": 508.268,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 27,
+          "ttft_ms": 296.311,
+          "itl_ms": 47.823,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 45.19215,
+          "task": 12,
+          "latency_ms": 4796.607,
+          "text": "A database transaction is a sequence of operations that are treated as a single, atomic unit of work. All operations within the transaction must either complete successfully together or be rolled back entirely if any operation fails. This ensures data consistency and integrity by preventing partial updates that could leave the database in an inconsistent state. Transactions follow the AC",
+          "tokens": 64,
+          "prompt_tokens": 19,
+          "ttft_ms": 329.427,
+          "itl_ms": 70.899,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 49.98887,
+          "task": 11,
+          "latency_ms": 447.67,
+          "text": "09:25",
+          "tokens": 6,
+          "prompt_tokens": 47,
+          "ttft_ms": 91.488,
+          "itl_ms": 57.281,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 50.43666,
+          "task": 9,
+          "latency_ms": 337.0,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 103.788,
+          "itl_ms": 51.107,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "concurrency": 2,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 37.4186,
+        "tokens": 614,
+        "tps": 16.409,
+        "rps": 0.855,
+        "correct": 22,
+        "graded": 24,
+        "usd_per_million": 4.2321,
+        "ttft_ms": {
+          "p50": 232.112,
+          "p95": 544.12,
+          "p99": 577.716
+        },
+        "itl_ms": {
+          "p50": 86.463,
+          "p95": 116.697,
+          "p99": 129.238
+        },
+        "latency_ms": {
+          "p50": 746.055,
+          "p95": 7429.423,
+          "p99": 8396.002
+        },
+        "cpu_pct": 67.8,
+        "cpu_mib": 12691,
+        "gpu_pct": 0.0,
+        "gpu_mib": 0.0
+      },
+      "host": [
+        [
+          0.254,
+          74.3,
+          12572
+        ],
+        [
+          0.511,
+          81.9,
+          12579
+        ],
+        [
+          0.769,
+          75.5,
+          12584
+        ],
+        [
+          1.026,
+          76.9,
+          12577
+        ],
+        [
+          1.281,
+          70.6,
+          12576
+        ],
+        [
+          1.538,
+          64.6,
+          12596
+        ],
+        [
+          1.795,
+          62.4,
+          12591
+        ],
+        [
+          2.052,
+          74.9,
+          12603
+        ],
+        [
+          2.303,
+          62.4,
+          12606
+        ],
+        [
+          2.566,
+          62.1,
+          12618
+        ],
+        [
+          2.817,
+          55.3,
+          12617
+        ],
+        [
+          3.073,
+          66.9,
+          12612
+        ],
+        [
+          3.325,
+          74.4,
+          12612
+        ],
+        [
+          3.587,
+          89.8,
+          12618
+        ],
+        [
+          3.844,
+          79.9,
+          12620
+        ],
+        [
+          4.101,
+          77.0,
+          12594
+        ],
+        [
+          4.358,
+          64.8,
+          12594
+        ],
+        [
+          4.615,
+          61.0,
+          12610
+        ],
+        [
+          4.866,
+          54.0,
+          12607
+        ],
+        [
+          5.122,
+          57.0,
+          12601
+        ],
+        [
+          5.379,
+          63.8,
+          12597
+        ],
+        [
+          5.636,
+          62.4,
+          12602
+        ],
+        [
+          5.893,
+          71.6,
+          12603
+        ],
+        [
+          6.149,
+          76.0,
+          12600
+        ],
+        [
+          6.407,
+          75.5,
+          12597
+        ],
+        [
+          6.658,
+          76.8,
+          12614
+        ],
+        [
+          6.913,
+          72.3,
+          12610
+        ],
+        [
+          7.164,
+          70.3,
+          12609
+        ],
+        [
+          7.421,
+          65.9,
+          12609
+        ],
+        [
+          7.678,
+          62.9,
+          12619
+        ],
+        [
+          7.934,
+          68.9,
+          12624
+        ],
+        [
+          8.198,
+          79.4,
+          12623
+        ],
+        [
+          8.455,
+          63.5,
+          12618
+        ],
+        [
+          8.712,
+          58.0,
+          12625
+        ],
+        [
+          8.969,
+          56.2,
+          12624
+        ],
+        [
+          9.225,
+          73.7,
+          12612
+        ],
+        [
+          9.482,
+          72.3,
+          12616
+        ],
+        [
+          9.734,
+          64.6,
+          12630
+        ],
+        [
+          9.996,
+          68.8,
+          12631
+        ],
+        [
+          10.254,
+          67.5,
+          12633
+        ],
+        [
+          10.511,
+          73.5,
+          12656
+        ],
+        [
+          10.767,
+          83.9,
+          12651
+        ],
+        [
+          11.018,
+          70.0,
+          12668
+        ],
+        [
+          11.274,
+          69.8,
+          12667
+        ],
+        [
+          11.532,
+          62.0,
+          12673
+        ],
+        [
+          11.788,
+          57.5,
+          12672
+        ],
+        [
+          12.045,
+          55.8,
+          12672
+        ],
+        [
+          12.296,
+          60.3,
+          12672
+        ],
+        [
+          12.554,
+          58.8,
+          12673
+        ],
+        [
+          12.809,
+          62.4,
+          12676
+        ],
+        [
+          13.066,
+          56.3,
+          12676
+        ],
+        [
+          13.323,
+          56.9,
+          12673
+        ],
+        [
+          13.587,
+          58.7,
+          12674
+        ],
+        [
+          13.844,
+          60.1,
+          12672
+        ],
+        [
+          14.097,
+          63.3,
+          12670
+        ],
+        [
+          14.35,
+          67.7,
+          12669
+        ],
+        [
+          14.602,
+          59.5,
+          12673
+        ],
+        [
+          14.858,
+          58.3,
+          12671
+        ],
+        [
+          15.114,
+          70.8,
+          12656
+        ],
+        [
+          15.365,
+          70.3,
+          12654
+        ],
+        [
+          15.621,
+          60.1,
+          12667
+        ],
+        [
+          15.878,
+          59.6,
+          12663
+        ],
+        [
+          16.137,
+          58.2,
+          12662
+        ],
+        [
+          16.392,
+          72.5,
+          12665
+        ],
+        [
+          16.649,
+          59.0,
+          12671
+        ],
+        [
+          16.906,
+          59.3,
+          12671
+        ],
+        [
+          17.163,
+          55.7,
+          12669
+        ],
+        [
+          17.427,
+          65.5,
+          12666
+        ],
+        [
+          17.678,
+          66.9,
+          12668
+        ],
+        [
+          17.934,
+          78.0,
+          12668
+        ],
+        [
+          18.191,
+          68.6,
+          12668
+        ],
+        [
+          18.448,
+          69.1,
+          12668
+        ],
+        [
+          18.699,
+          66.2,
+          12672
+        ],
+        [
+          18.955,
+          67.2,
+          12672
+        ],
+        [
+          19.212,
+          72.7,
+          12662
+        ],
+        [
+          19.468,
+          67.8,
+          12662
+        ],
+        [
+          19.726,
+          60.7,
+          12671
+        ],
+        [
+          19.983,
+          66.7,
+          12665
+        ],
+        [
+          20.239,
+          66.7,
+          12661
+        ],
+        [
+          20.497,
+          64.7,
+          12666
+        ],
+        [
+          20.753,
+          64.8,
+          12670
+        ],
+        [
+          21.017,
+          63.9,
+          12670
+        ],
+        [
+          21.274,
+          65.1,
+          12667
+        ],
+        [
+          21.531,
+          68.5,
+          12674
+        ],
+        [
+          21.788,
+          59.7,
+          12674
+        ],
+        [
+          22.045,
+          62.2,
+          12673
+        ],
+        [
+          22.301,
+          66.9,
+          12671
+        ],
+        [
+          22.558,
+          74.3,
+          12684
+        ],
+        [
+          22.816,
+          70.6,
+          12684
+        ],
+        [
+          23.074,
+          70.1,
+          12691
+        ],
+        [
+          23.329,
+          73.3,
+          12687
+        ],
+        [
+          23.586,
+          72.6,
+          12690
+        ],
+        [
+          23.843,
+          82.4,
+          12682
+        ],
+        [
+          24.097,
+          76.7,
+          12681
+        ],
+        [
+          24.352,
+          76.1,
+          12674
+        ],
+        [
+          24.609,
+          69.8,
+          12656
+        ],
+        [
+          24.864,
+          79.3,
+          12581
+        ],
+        [
+          25.116,
+          62.4,
+          12577
+        ],
+        [
+          25.371,
+          63.9,
+          12577
+        ],
+        [
+          25.622,
+          62.3,
+          12577
+        ],
+        [
+          25.885,
+          68.1,
+          12578
+        ],
+        [
+          26.142,
+          64.1,
+          12576
+        ],
+        [
+          26.399,
+          74.1,
+          12587
+        ],
+        [
+          26.656,
+          60.7,
+          12586
+        ],
+        [
+          26.913,
+          71.4,
+          12585
+        ],
+        [
+          27.172,
+          63.8,
+          12587
+        ],
+        [
+          27.427,
+          63.7,
+          12587
+        ],
+        [
+          27.678,
+          79.2,
+          12594
+        ],
+        [
+          27.933,
+          64.9,
+          12602
+        ],
+        [
+          28.184,
+          66.8,
+          12601
+        ],
+        [
+          28.44,
+          68.6,
+          12601
+        ],
+        [
+          28.691,
+          67.4,
+          12601
+        ],
+        [
+          28.947,
+          68.6,
+          12601
+        ],
+        [
+          29.199,
+          73.0,
+          12601
+        ],
+        [
+          29.454,
+          73.1,
+          12601
+        ],
+        [
+          29.706,
+          77.6,
+          12599
+        ],
+        [
+          29.962,
+          74.0,
+          12599
+        ],
+        [
+          30.218,
+          74.5,
+          12599
+        ],
+        [
+          30.475,
+          74.3,
+          12599
+        ],
+        [
+          30.732,
+          72.9,
+          12605
+        ],
+        [
+          30.983,
+          71.2,
+          12605
+        ],
+        [
+          31.239,
+          71.7,
+          12604
+        ],
+        [
+          31.497,
+          69.9,
+          12606
+        ],
+        [
+          31.753,
+          71.2,
+          12610
+        ],
+        [
+          32.01,
+          77.5,
+          12610
+        ],
+        [
+          32.267,
+          72.6,
+          12609
+        ],
+        [
+          32.523,
+          69.2,
+          12608
+        ],
+        [
+          32.789,
+          66.4,
+          12608
+        ],
+        [
+          33.045,
+          66.8,
+          12608
+        ],
+        [
+          33.296,
+          70.3,
+          12622
+        ],
+        [
+          33.551,
+          62.3,
+          12621
+        ],
+        [
+          33.808,
+          68.6,
+          12620
+        ],
+        [
+          34.065,
+          66.3,
+          12617
+        ],
+        [
+          34.323,
+          68.3,
+          12617
+        ],
+        [
+          34.579,
+          64.3,
+          12620
+        ],
+        [
+          34.836,
+          65.1,
+          12620
+        ],
+        [
+          35.094,
+          70.2,
+          12611
+        ],
+        [
+          35.345,
+          66.9,
+          12611
+        ],
+        [
+          35.6,
+          66.0,
+          12619
+        ],
+        [
+          35.857,
+          67.0,
+          12613
+        ],
+        [
+          36.123,
+          64.9,
+          12612
+        ],
+        [
+          36.378,
+          69.7,
+          12610
+        ],
+        [
+          36.629,
+          64.5,
+          12617
+        ],
+        [
+          36.885,
+          70.5,
+          12616
+        ],
+        [
+          37.15,
+          62.3,
+          12615
+        ],
+        [
+          37.405,
+          67.5,
+          12615
+        ]
+      ],
+      "gpu": [
+        [
+          0.068,
+          0.0,
+          0.0
+        ],
+        [
+          0.326,
+          0.0,
+          0.0
+        ],
+        [
+          23.1,
+          0.0,
+          0.0
+        ],
+        [
+          23.352,
+          0.0,
+          0.0
+        ],
+        [
+          23.605,
+          0.0,
+          0.0
+        ],
+        [
+          23.857,
+          0.0,
+          0.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00024,
+          "task": 12,
+          "latency_ms": 7423.353,
+          "text": "A database transaction is a sequence of operations that are treated as a single, indivisible unit of work. All operations within the transaction must either complete successfully together or be rolled back entirely if any operation fails, ensuring data consistency. Transactions follow the ACID properties—Atomicity, Consistency, Isolation, and Durability",
+          "tokens": 64,
+          "prompt_tokens": 19,
+          "ttft_ms": 508.489,
+          "itl_ms": 109.75,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.0008,
+          "task": 2,
+          "latency_ms": 809.913,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 508.536,
+          "itl_ms": 68.29,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.81084,
+          "task": 4,
+          "latency_ms": 1105.426,
+          "text": "4,9,17,22",
+          "tokens": 10,
+          "prompt_tokens": 42,
+          "ttft_ms": 186.14,
+          "itl_ms": 90.336,
+          "chunks": 9,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.9164,
+          "task": 14,
+          "latency_ms": 7436.841,
+          "text": "Reducing API latency is crucial for delivering a responsive and efficient user experience. Here are five effective ways to reduce API latency, along with explanations for each:\n\n---\n\n**1. Optimize Caching Strategies**\n\n**Explanation:**  \nCaching stores frequently accessed data in memory or on disk, so it can be retrieved quickly without",
+          "tokens": 64,
+          "prompt_tokens": 20,
+          "ttft_ms": 534.632,
+          "itl_ms": 109.55,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 7.42372,
+          "task": 5,
+          "latency_ms": 394.892,
+          "text": "13",
+          "tokens": 3,
+          "prompt_tokens": 42,
+          "ttft_ms": 194.095,
+          "itl_ms": 50.918,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 7.81872,
+          "task": 3,
+          "latency_ms": 306.097,
+          "text": "green",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 189.81,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 8.12495,
+          "task": 1,
+          "latency_ms": 785.187,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 31,
+          "ttft_ms": 494.254,
+          "itl_ms": 64.197,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 8.91024,
+          "task": 13,
+          "latency_ms": 7212.755,
+          "text": "Certainly! The difference between a **queue** and a **stack** lies in the **order in which elements are added and removed** — this is known as their **data structure behavior**.\n\nThey both follow different principles of access:\n\n---\n\n### 🔹 Stack: **Last In, First Out (LIFO)**\n\n",
+          "tokens": 64,
+          "prompt_tokens": 22,
+          "ttft_ms": 241.612,
+          "itl_ms": 110.638,
+          "chunks": 63,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 9.35338,
+          "task": 2,
+          "latency_ms": 671.883,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 228.816,
+          "itl_ms": 99.623,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 10.02539,
+          "task": 6,
+          "latency_ms": 386.803,
+          "text": "red",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 235.407,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 10.41231,
+          "task": 15,
+          "latency_ms": 7262.347,
+          "text": "Automated tests matter because they significantly improve software development efficiency, reliability, and quality. Unlike manual testing, which is time-consuming and prone to human error, automated tests can be executed repeatedly and quickly, especially in continuous integration and delivery pipelines. They ensure that code changes do not break existing functionality, catch bugs early, and",
+          "tokens": 64,
+          "prompt_tokens": 17,
+          "ttft_ms": 588.853,
+          "itl_ms": 105.92,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 16.12315,
+          "task": 14,
+          "latency_ms": 6946.853,
+          "text": "Reducing API latency is crucial for delivering a responsive and efficient user experience. Here are five effective ways to reduce API latency, along with explanations for each:\n\n---\n\n**1. Optimize Caching Strategies**\n\n*Explanation:*  \nCaching stores frequently accessed data in memory or on disk, so the API doesn’t need to",
+          "tokens": 64,
+          "prompt_tokens": 20,
+          "ttft_ms": 552.926,
+          "itl_ms": 101.483,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 17.67479,
+          "task": 13,
+          "latency_ms": 6644.73,
+          "text": "Certainly! The difference between a **queue** and a **stack** lies in the **order in which elements are added and removed** — this is known as their **data structure behavior**.\n\nThey both follow different principles of access:\n\n---\n\n### 🔹 Stack: **Last In, First Out (LIFO)**\n\n",
+          "tokens": 64,
+          "prompt_tokens": 22,
+          "ttft_ms": 200.03,
+          "itl_ms": 102.285,
+          "chunks": 63,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 23.07013,
+          "task": 8,
+          "latency_ms": 512.045,
+          "text": "9.8",
+          "tokens": 4,
+          "prompt_tokens": 36,
+          "ttft_ms": 185.052,
+          "itl_ms": 71.568,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 23.58231,
+          "task": 10,
+          "latency_ms": 534.13,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 27,
+          "ttft_ms": 203.507,
+          "itl_ms": 73.725,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 24.11662,
+          "task": 5,
+          "latency_ms": 387.62,
+          "text": "13",
+          "tokens": 3,
+          "prompt_tokens": 42,
+          "ttft_ms": 204.317,
+          "itl_ms": 37.859,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 24.31965,
+          "task": 3,
+          "latency_ms": 268.667,
+          "text": "green",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 185.859,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 24.50439,
+          "task": 4,
+          "latency_ms": 1096.6,
+          "text": "4,9,17,22",
+          "tokens": 10,
+          "prompt_tokens": 42,
+          "ttft_ms": 174.344,
+          "itl_ms": 90.928,
+          "chunks": 9,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 24.58844,
+          "task": 0,
+          "latency_ms": 620.765,
+          "text": "7342",
+          "tokens": 5,
+          "prompt_tokens": 40,
+          "ttft_ms": 200.845,
+          "itl_ms": 79.044,
+          "chunks": 4,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 25.20932,
+          "task": 9,
+          "latency_ms": 470.448,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 190.297,
+          "itl_ms": 67.062,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 25.60115,
+          "task": 1,
+          "latency_ms": 471.032,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 31,
+          "ttft_ms": 164.756,
+          "itl_ms": 67.726,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 25.67987,
+          "task": 8,
+          "latency_ms": 472.367,
+          "text": "9.8",
+          "tokens": 4,
+          "prompt_tokens": 36,
+          "ttft_ms": 192.963,
+          "itl_ms": 66.321,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 26.0723,
+          "task": 15,
+          "latency_ms": 8826.93,
+          "text": "Automated tests matter because they significantly improve software development efficiency, reliability, and quality. Unlike manual testing, which is time-consuming and prone to human error, automated tests can execute repeatedly and consistently across different environments and code versions. This enables developers to quickly detect bugs, validate functionality after each code change, and ensure that new",
+          "tokens": 64,
+          "prompt_tokens": 17,
+          "ttft_ms": 467.741,
+          "itl_ms": 132.67,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 26.15236,
+          "task": 11,
+          "latency_ms": 1285.506,
+          "text": "09:25",
+          "tokens": 6,
+          "prompt_tokens": 47,
+          "ttft_ms": 536.915,
+          "itl_ms": 119.96,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 27.43799,
+          "task": 0,
+          "latency_ms": 832.291,
+          "text": "7342",
+          "tokens": 5,
+          "prompt_tokens": 40,
+          "ttft_ms": 244.495,
+          "itl_ms": 110.251,
+          "chunks": 4,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 28.27038,
+          "task": 7,
+          "latency_ms": 812.127,
+          "text": "22",
+          "tokens": 3,
+          "prompt_tokens": 33,
+          "ttft_ms": 517.581,
+          "itl_ms": 72.715,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 29.08261,
+          "task": 6,
+          "latency_ms": 385.947,
+          "text": "red",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 236.156,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 29.46867,
+          "task": 7,
+          "latency_ms": 549.121,
+          "text": "22",
+          "tokens": 3,
+          "prompt_tokens": 33,
+          "ttft_ms": 243.053,
+          "itl_ms": 75.712,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 30.01795,
+          "task": 10,
+          "latency_ms": 911.062,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 27,
+          "ttft_ms": 463.413,
+          "itl_ms": 100.588,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 30.92915,
+          "task": 12,
+          "latency_ms": 6489.357,
+          "text": "A database transaction is a sequence of operations that are treated as a single, atomic unit of work. All operations within the transaction must either complete successfully together or be rolled back entirely if any operation fails. This ensures data consistency and integrity by preventing partial updates that could leave the database in an inconsistent state. Transactions follow the AC",
+          "tokens": 64,
+          "prompt_tokens": 19,
+          "ttft_ms": 522.834,
+          "itl_ms": 94.701,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 34.89941,
+          "task": 11,
+          "latency_ms": 706.923,
+          "text": "09:25",
+          "tokens": 6,
+          "prompt_tokens": 47,
+          "ttft_ms": 190.414,
+          "itl_ms": 82.589,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 35.60644,
+          "task": 9,
+          "latency_ms": 499.091,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 187.456,
+          "itl_ms": 69.425,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 28.4331,
+        "tokens": 614,
+        "tps": 21.595,
+        "rps": 1.125,
+        "correct": 22,
+        "graded": 24,
+        "usd_per_million": 3.2158,
+        "ttft_ms": {
+          "p50": 346.411,
+          "p95": 764.096,
+          "p99": 817.02
+        },
+        "itl_ms": {
+          "p50": 99.475,
+          "p95": 161.816,
+          "p99": 167.787
+        },
+        "latency_ms": {
+          "p50": 908.948,
+          "p95": 10732.501,
+          "p99": 10941.452
+        },
+        "cpu_pct": 74.7,
+        "cpu_mib": 12711,
+        "gpu_pct": 0.0,
+        "gpu_mib": 0.0
+      },
+      "host": [
+        [
+          0.252,
+          66.6,
+          12595
+        ],
+        [
+          0.521,
+          69.0,
+          12606
+        ],
+        [
+          0.773,
+          65.7,
+          12606
+        ],
+        [
+          1.03,
+          76.2,
+          12601
+        ],
+        [
+          1.294,
+          71.8,
+          12609
+        ],
+        [
+          1.551,
+          68.4,
+          12609
+        ],
+        [
+          1.806,
+          69.6,
+          12607
+        ],
+        [
+          2.058,
+          74.3,
+          12605
+        ],
+        [
+          2.315,
+          73.5,
+          12609
+        ],
+        [
+          2.568,
+          75.2,
+          12608
+        ],
+        [
+          2.821,
+          76.2,
+          12602
+        ],
+        [
+          3.078,
+          71.6,
+          12599
+        ],
+        [
+          3.342,
+          67.9,
+          12599
+        ],
+        [
+          3.599,
+          78.5,
+          12593
+        ],
+        [
+          3.851,
+          71.0,
+          12649
+        ],
+        [
+          4.114,
+          74.1,
+          12647
+        ],
+        [
+          4.37,
+          72.0,
+          12647
+        ],
+        [
+          4.629,
+          78.6,
+          12653
+        ],
+        [
+          4.891,
+          91.5,
+          12671
+        ],
+        [
+          5.148,
+          85.0,
+          12704
+        ],
+        [
+          5.405,
+          78.1,
+          12711
+        ],
+        [
+          5.662,
+          85.4,
+          12686
+        ],
+        [
+          5.919,
+          70.4,
+          12686
+        ],
+        [
+          6.176,
+          74.5,
+          12685
+        ],
+        [
+          6.436,
+          71.7,
+          12699
+        ],
+        [
+          6.69,
+          74.0,
+          12696
+        ],
+        [
+          6.946,
+          79.2,
+          12695
+        ],
+        [
+          7.203,
+          74.6,
+          12694
+        ],
+        [
+          7.46,
+          76.1,
+          12695
+        ],
+        [
+          7.718,
+          79.0,
+          12695
+        ],
+        [
+          7.974,
+          78.4,
+          12693
+        ],
+        [
+          8.231,
+          82.2,
+          12637
+        ],
+        [
+          8.488,
+          76.5,
+          12472
+        ],
+        [
+          8.745,
+          70.4,
+          12198
+        ],
+        [
+          9.002,
+          72.1,
+          12019
+        ],
+        [
+          9.253,
+          72.1,
+          11877
+        ],
+        [
+          9.509,
+          68.9,
+          11738
+        ],
+        [
+          9.773,
+          68.5,
+          11738
+        ],
+        [
+          10.03,
+          70.5,
+          11739
+        ],
+        [
+          10.288,
+          82.5,
+          11756
+        ],
+        [
+          10.544,
+          75.9,
+          11760
+        ],
+        [
+          10.8,
+          75.8,
+          11743
+        ],
+        [
+          11.058,
+          83.7,
+          11787
+        ],
+        [
+          11.315,
+          77.6,
+          11808
+        ],
+        [
+          11.571,
+          74.4,
+          11814
+        ],
+        [
+          11.835,
+          74.6,
+          11828
+        ],
+        [
+          12.092,
+          73.9,
+          11825
+        ],
+        [
+          12.349,
+          74.6,
+          11832
+        ],
+        [
+          12.606,
+          70.9,
+          11827
+        ],
+        [
+          12.863,
+          72.6,
+          11833
+        ],
+        [
+          13.129,
+          87.2,
+          11857
+        ],
+        [
+          13.391,
+          79.4,
+          11868
+        ],
+        [
+          13.648,
+          65.6,
+          11843
+        ],
+        [
+          13.905,
+          69.8,
+          11837
+        ],
+        [
+          14.161,
+          67.3,
+          11844
+        ],
+        [
+          14.42,
+          62.4,
+          11849
+        ],
+        [
+          14.683,
+          73.6,
+          11839
+        ],
+        [
+          14.953,
+          71.7,
+          11832
+        ],
+        [
+          15.21,
+          72.5,
+          11837
+        ],
+        [
+          15.476,
+          77.6,
+          11833
+        ],
+        [
+          15.731,
+          70.0,
+          11834
+        ],
+        [
+          15.989,
+          79.8,
+          11801
+        ],
+        [
+          16.245,
+          81.4,
+          11801
+        ],
+        [
+          16.502,
+          76.0,
+          11799
+        ],
+        [
+          16.753,
+          71.7,
+          11794
+        ],
+        [
+          17.009,
+          75.6,
+          11793
+        ],
+        [
+          17.266,
+          70.6,
+          11795
+        ],
+        [
+          17.523,
+          71.2,
+          11786
+        ],
+        [
+          17.783,
+          80.2,
+          11788
+        ],
+        [
+          18.037,
+          74.9,
+          11785
+        ],
+        [
+          18.289,
+          74.7,
+          11780
+        ],
+        [
+          18.543,
+          73.9,
+          11779
+        ],
+        [
+          18.8,
+          71.4,
+          11779
+        ],
+        [
+          19.052,
+          70.5,
+          11779
+        ],
+        [
+          19.308,
+          77.0,
+          11780
+        ],
+        [
+          19.564,
+          78.9,
+          11787
+        ],
+        [
+          19.821,
+          80.1,
+          11788
+        ],
+        [
+          20.085,
+          78.4,
+          11782
+        ],
+        [
+          20.342,
+          80.0,
+          11780
+        ],
+        [
+          20.599,
+          80.3,
+          11777
+        ],
+        [
+          20.863,
+          78.6,
+          11780
+        ],
+        [
+          21.123,
+          74.9,
+          11783
+        ],
+        [
+          21.377,
+          72.3,
+          11783
+        ],
+        [
+          21.634,
+          70.4,
+          11793
+        ],
+        [
+          21.89,
+          68.3,
+          11794
+        ],
+        [
+          22.142,
+          69.6,
+          11797
+        ],
+        [
+          22.398,
+          68.4,
+          11798
+        ],
+        [
+          22.654,
+          68.7,
+          11793
+        ],
+        [
+          22.911,
+          66.9,
+          11795
+        ],
+        [
+          23.163,
+          71.7,
+          11793
+        ],
+        [
+          23.426,
+          71.8,
+          11798
+        ],
+        [
+          23.682,
+          70.7,
+          11798
+        ],
+        [
+          23.939,
+          77.0,
+          11798
+        ],
+        [
+          24.191,
+          74.2,
+          11796
+        ],
+        [
+          24.454,
+          68.8,
+          11794
+        ],
+        [
+          24.71,
+          70.5,
+          11795
+        ],
+        [
+          24.967,
+          67.3,
+          11791
+        ],
+        [
+          25.218,
+          70.6,
+          11792
+        ],
+        [
+          25.474,
+          88.5,
+          11807
+        ],
+        [
+          25.731,
+          79.6,
+          11817
+        ],
+        [
+          25.987,
+          83.2,
+          11831
+        ],
+        [
+          26.244,
+          80.8,
+          11841
+        ],
+        [
+          26.501,
+          83.3,
+          11860
+        ],
+        [
+          26.752,
+          82.9,
+          11866
+        ],
+        [
+          27.019,
+          73.5,
+          11866
+        ],
+        [
+          27.272,
+          73.9,
+          11868
+        ],
+        [
+          27.523,
+          77.3,
+          11864
+        ],
+        [
+          27.779,
+          72.7,
+          11865
+        ],
+        [
+          28.031,
+          75.9,
+          11865
+        ],
+        [
+          28.283,
+          81.6,
+          11868
+        ]
+      ],
+      "gpu": [
+        [
+          0.059,
+          0.0,
+          0.0
+        ],
+        [
+          0.315,
+          0.0,
+          0.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00026,
+          "task": 12,
+          "latency_ms": 10698.813,
+          "text": "A database transaction is a sequence of operations that are executed as a single, atomic unit of work. All operations within the transaction must either complete successfully together or be rolled back entirely if any operation fails. This ensures data consistency and integrity by preventing partial updates that could leave the database in an inconsistent state. Transactions follow the AC",
+          "tokens": 64,
+          "prompt_tokens": 19,
+          "ttft_ms": 503.434,
+          "itl_ms": 161.816,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.00086,
+          "task": 2,
+          "latency_ms": 912.468,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 504.99,
+          "itl_ms": 88.57,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.0021,
+          "task": 4,
+          "latency_ms": 1759.657,
+          "text": "4,9,17,22",
+          "tokens": 10,
+          "prompt_tokens": 42,
+          "ttft_ms": 502.737,
+          "itl_ms": 124.246,
+          "chunks": 9,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.00316,
+          "task": 14,
+          "latency_ms": 10695.135,
+          "text": "Reducing API latency is crucial for delivering fast, responsive applications. Here are five effective ways to reduce API latency, along with explanations for each:\n\n---\n\n**1. Optimize Caching Strategies**\n\n**Explanation:**  \nCaching stores frequently accessed data in memory or on disk, so the API doesn’t need to recompute",
+          "tokens": 64,
+          "prompt_tokens": 20,
+          "ttft_ms": 499.905,
+          "itl_ms": 161.816,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.9135,
+          "task": 5,
+          "latency_ms": 569.096,
+          "text": "13",
+          "tokens": 3,
+          "prompt_tokens": 42,
+          "ttft_ms": 287.186,
+          "itl_ms": 71.56,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.48271,
+          "task": 3,
+          "latency_ms": 464.489,
+          "text": "green",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 280.554,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.7619,
+          "task": 1,
+          "latency_ms": 773.866,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 31,
+          "ttft_ms": 344.981,
+          "itl_ms": 96.66,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.94729,
+          "task": 13,
+          "latency_ms": 11016.83,
+          "text": "Certainly! The difference between a **queue** and a **stack** lies in the **order in which elements are added and removed** — this is known as their **data structure principle**.\n\n---\n\n### 🔹 Key Difference:\n- **Stack** follows **Last In, First Out (LIFO)** — the last",
+          "tokens": 64,
+          "prompt_tokens": 22,
+          "ttft_ms": 305.965,
+          "itl_ms": 169.996,
+          "chunks": 63,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.5359,
+          "task": 2,
+          "latency_ms": 851.564,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 411.836,
+          "itl_ms": 96.827,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.3876,
+          "task": 6,
+          "latency_ms": 576.52,
+          "text": "red",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 424.564,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.96429,
+          "task": 15,
+          "latency_ms": 10773.675,
+          "text": "Automated tests matter because they significantly improve software development efficiency, reliability, and quality. Unlike manual testing, which is time-consuming and prone to human error, automated tests can execute repeatedly and consistently across different environments and code versions. This enables developers to quickly detect bugs, validate functionality after each code change, and ensure that new",
+          "tokens": 64,
+          "prompt_tokens": 17,
+          "ttft_ms": 840.789,
+          "itl_ms": 157.654,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 10.69844,
+          "task": 14,
+          "latency_ms": 10684.398,
+          "text": "Reducing API latency is crucial for delivering a responsive and efficient user experience. Here are five effective ways to reduce API latency, along with explanations for each:\n\n---\n\n**1. Optimize Caching Strategies**\n\n*Explanation:*  \nCaching stores frequently accessed data in memory or on disk, so the API doesn’t need to",
+          "tokens": 64,
+          "prompt_tokens": 20,
+          "ttft_ms": 764.116,
+          "itl_ms": 157.448,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 10.69921,
+          "task": 13,
+          "latency_ms": 10684.01,
+          "text": "Certainly! The difference between a **queue** and a **stack** lies in the **order in which elements are added and removed** — this is known as their **data structure behavior**.\n\nThey both follow different principles of access:\n\n---\n\n### 🔹 Stack: **Last In, First Out (LIFO)**\n\n",
+          "tokens": 64,
+          "prompt_tokens": 22,
+          "ttft_ms": 764.08,
+          "itl_ms": 157.448,
+          "chunks": 63,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 12.96427,
+          "task": 8,
+          "latency_ms": 751.335,
+          "text": "9.8",
+          "tokens": 4,
+          "prompt_tokens": 36,
+          "ttft_ms": 329.433,
+          "itl_ms": 96.215,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 13.71574,
+          "task": 10,
+          "latency_ms": 720.504,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 27,
+          "ttft_ms": 292.77,
+          "itl_ms": 94.588,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 14.43644,
+          "task": 5,
+          "latency_ms": 710.46,
+          "text": "13",
+          "tokens": 3,
+          "prompt_tokens": 42,
+          "ttft_ms": 302.752,
+          "itl_ms": 92.744,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 14.73813,
+          "task": 3,
+          "latency_ms": 559.188,
+          "text": "green",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 408.309,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 15.147,
+          "task": 4,
+          "latency_ms": 1631.352,
+          "text": "4,9,17,22",
+          "tokens": 10,
+          "prompt_tokens": 42,
+          "ttft_ms": 308.782,
+          "itl_ms": 131.352,
+          "chunks": 9,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 15.29745,
+          "task": 0,
+          "latency_ms": 905.717,
+          "text": "7342",
+          "tokens": 5,
+          "prompt_tokens": 40,
+          "ttft_ms": 306.757,
+          "itl_ms": 111.737,
+          "chunks": 4,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 16.20331,
+          "task": 9,
+          "latency_ms": 766.988,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 297.792,
+          "itl_ms": 92.346,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 16.77849,
+          "task": 1,
+          "latency_ms": 777.096,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 31,
+          "ttft_ms": 347.841,
+          "itl_ms": 93.813,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 16.97042,
+          "task": 8,
+          "latency_ms": 783.205,
+          "text": "9.8",
+          "tokens": 4,
+          "prompt_tokens": 36,
+          "ttft_ms": 293.965,
+          "itl_ms": 97.202,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 17.55572,
+          "task": 15,
+          "latency_ms": 9089.096,
+          "text": "Automated tests matter because they significantly improve software development efficiency, reliability, and quality. Unlike manual testing, which is time-consuming and prone to human error, automated tests can execute repeatedly and consistently across different environments and code versions. This enables developers to quickly detect bugs, validate functionality after each code change, and ensure that new",
+          "tokens": 64,
+          "prompt_tokens": 17,
+          "ttft_ms": 699.414,
+          "itl_ms": 133.157,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 17.75375,
+          "task": 11,
+          "latency_ms": 1356.476,
+          "text": "09:25",
+          "tokens": 6,
+          "prompt_tokens": 47,
+          "ttft_ms": 653.654,
+          "itl_ms": 112.145,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 19.11036,
+          "task": 0,
+          "latency_ms": 912.179,
+          "text": "7342",
+          "tokens": 5,
+          "prompt_tokens": 40,
+          "ttft_ms": 306.663,
+          "itl_ms": 112.779,
+          "chunks": 4,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 20.02267,
+          "task": 7,
+          "latency_ms": 629.302,
+          "text": "22",
+          "tokens": 3,
+          "prompt_tokens": 33,
+          "ttft_ms": 323.845,
+          "itl_ms": 75.716,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 20.65211,
+          "task": 6,
+          "latency_ms": 440.339,
+          "text": "red",
+          "tokens": 2,
+          "prompt_tokens": 32,
+          "ttft_ms": 301.624,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 21.09257,
+          "task": 7,
+          "latency_ms": 930.174,
+          "text": "22",
+          "tokens": 3,
+          "prompt_tokens": 33,
+          "ttft_ms": 293.279,
+          "itl_ms": 51.657,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 21.38297,
+          "task": 10,
+          "latency_ms": 1054.785,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 27,
+          "ttft_ms": 638.368,
+          "itl_ms": 93.108,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 21.38332,
+          "task": 12,
+          "latency_ms": 7049.559,
+          "text": "A database transaction is a sequence of operations that are treated as a single, atomic unit of work. All operations within the transaction must succeed or all must be rolled back if any operation fails, ensuring data consistency. Transactions follow the ACID properties—Atomicity, Consistency, Isolation, and Durability—guar",
+          "tokens": 64,
+          "prompt_tokens": 19,
+          "ttft_ms": 638.637,
+          "itl_ms": 101.748,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 22.02284,
+          "task": 11,
+          "latency_ms": 1044.311,
+          "text": "09:25",
+          "tokens": 6,
+          "prompt_tokens": 47,
+          "ttft_ms": 280.668,
+          "itl_ms": 125.536,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 22.43787,
+          "task": 9,
+          "latency_ms": 786.723,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 30,
+          "ttft_ms": 358.195,
+          "itl_ms": 89.726,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+name: Test and publish dashboard
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - run: docker compose config --quiet && docker build -t tokenscope .
+      - run: |
+          docker run -d --rm -p 127.0.0.1:8088:8080 tokenscope
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8088/runs.json
+          python bundle.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: runs/site
+  deploy:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@v4

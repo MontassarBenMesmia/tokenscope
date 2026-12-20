@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TokenScope · Inference lab</title>
+<link rel="stylesheet" href="style.css">
+<header><div><strong><i></i>TokenScope</strong><span>Inference lab</span><a href="https://github.com/MontassarBenMesmia/tokenscope">Source ↗</a></div></header>
+<main>
+<section class="top"><div><b class="eyebrow">01 &nbsp; / &nbsp; EXPERIMENTS</b><h1>Serving performance</h1><div id="subtitle">Loading recorded streams…</div></div>
+<label>Assumed compute price · USD/h <input type="number" min="0" step=".05" id="rate" value="0.25"></label></section>
+<section id="picker"><label>Model and runtime<select id="model"></select></label><div><b>Concurrent clients</b><div id="levels"></div></div><a id="raw" download>Download JSON ↓</a></section>
+<div id="cards"></div>
+<div class="grid">
+<article><h2>Throughput vs. load</h2><small>Generated tokens per second · higher is faster</small><div id="chart"></div></article>
+<article><h2>Streaming latency</h2><small>Milliseconds · lower is faster</small><div id="lat"></div></article>
+</div>
+<article><h2>Resource use</h2><small>System-wide samples during the batch · memory peaks in MiB</small><div id="resources"></div></article>
+<section class="top"><div><b class="eyebrow">02 &nbsp; / &nbsp; COMPARISON</b><h1>Quality and cost</h1><div>At the selected concurrency. Different hosts and model families are separate experiments.</div></div></section>
+<article><div class="scroll"><table id="comparison"></table></div></article>
+<section class="top"><div><b class="eyebrow">03 &nbsp; / &nbsp; REQUEST LOG</b><h1>Inspect responses</h1></div>
+<label>Show<select id="filter"><option>All requests</option><option>Misses</option><option>Passed</option><option>Ungraded</option></select></label></section>
+<article id="log"></article>
+<footer>Recorded runs · TTFT starts before HTTP dispatch. ITL is estimated from first and last text arrivals and reported output tokens. Costs are scenarios, not invoices. Exact match ignores case and outer whitespace. Small samples make tail estimates noisy.</footer>
+</main><script src="app.js"></script></html>
