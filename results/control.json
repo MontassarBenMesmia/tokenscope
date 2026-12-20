@@ -1,0 +1,2827 @@
+{
+  "meta": {
+    "model": "qwen-q4",
+    "started": "2026-12-20T18:48:17.795340+00:00",
+    "platform": "Windows",
+    "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+    "logical_cpu": 16,
+    "ram_mib": 16087,
+    "hourly_usd": 0.25,
+    "repeats": 2,
+    "engine": "llama.cpp",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU, 610.78",
+    "device": "none",
+    "gguf_sha256": "c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515",
+    "quant": "Q4_K_M",
+    "version": "b13550"
+  },
+  "warmup": {
+    "task": -1,
+    "latency_ms": 1490.263,
+    "text": "The primary color is typically defined as the color that is most commonly used and associated with the most widespread use in everyday life. In the context of color theory, the primary colors are red, yellow, and blue. These colors are often used together to create a wide range of hues and shades.",
+    "tokens": 60,
+    "prompt_tokens": 34,
+    "ttft_ms": 213.213,
+    "itl_ms": 21.342,
+    "chunks": 59,
+    "finish": "stop",
+    "correct": null
+  },
+  "runs": [
+    {
+      "concurrency": 1,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 16.334,
+        "tokens": 676,
+        "tps": 41.386,
+        "rps": 1.959,
+        "correct": 10,
+        "graded": 24,
+        "usd_per_million": 1.678,
+        "ttft_ms": {
+          "p50": 122.868,
+          "p95": 188.285,
+          "p99": 218.242
+        },
+        "itl_ms": {
+          "p50": 15.948,
+          "p95": 23.669,
+          "p99": 28.795
+        },
+        "latency_ms": {
+          "p50": 274.17,
+          "p95": 1359.509,
+          "p99": 1903.517
+        },
+        "cpu_pct": 94.6,
+        "cpu_mib": 14922,
+        "gpu_pct": 16.5,
+        "gpu_mib": 379.0
+      },
+      "host": [
+        [
+          0.266,
+          97.9,
+          14852
+        ],
+        [
+          0.518,
+          97.4,
+          14827
+        ],
+        [
+          0.773,
+          98.2,
+          14772
+        ],
+        [
+          1.035,
+          99.3,
+          14772
+        ],
+        [
+          1.31,
+          99.7,
+          14873
+        ],
+        [
+          1.613,
+          99.0,
+          14922
+        ],
+        [
+          1.875,
+          99.3,
+          14919
+        ],
+        [
+          2.135,
+          94.0,
+          14680
+        ],
+        [
+          2.393,
+          92.8,
+          14664
+        ],
+        [
+          2.659,
+          94.5,
+          14689
+        ],
+        [
+          2.921,
+          90.5,
+          14690
+        ],
+        [
+          3.177,
+          90.0,
+          14683
+        ],
+        [
+          3.435,
+          94.7,
+          14677
+        ],
+        [
+          3.696,
+          99.3,
+          14690
+        ],
+        [
+          3.979,
+          100.0,
+          14704
+        ],
+        [
+          4.252,
+          98.2,
+          14666
+        ],
+        [
+          4.518,
+          99.1,
+          14545
+        ],
+        [
+          4.837,
+          99.0,
+          14513
+        ],
+        [
+          5.101,
+          100.0,
+          14287
+        ],
+        [
+          5.364,
+          99.6,
+          14207
+        ],
+        [
+          5.622,
+          99.3,
+          13883
+        ],
+        [
+          5.884,
+          99.6,
+          13744
+        ],
+        [
+          6.138,
+          99.6,
+          13736
+        ],
+        [
+          6.401,
+          98.9,
+          13747
+        ],
+        [
+          6.658,
+          100.0,
+          13762
+        ],
+        [
+          6.924,
+          99.3,
+          13760
+        ],
+        [
+          7.207,
+          97.9,
+          13759
+        ],
+        [
+          7.47,
+          95.3,
+          13732
+        ],
+        [
+          7.728,
+          92.1,
+          13736
+        ],
+        [
+          7.981,
+          87.9,
+          13747
+        ],
+        [
+          8.249,
+          90.2,
+          13742
+        ],
+        [
+          8.591,
+          93.2,
+          13732
+        ],
+        [
+          8.849,
+          85.1,
+          13730
+        ],
+        [
+          9.101,
+          84.9,
+          13727
+        ],
+        [
+          9.362,
+          90.6,
+          13726
+        ],
+        [
+          9.623,
+          89.5,
+          13736
+        ],
+        [
+          9.885,
+          92.0,
+          13736
+        ],
+        [
+          10.137,
+          87.9,
+          13736
+        ],
+        [
+          10.394,
+          89.6,
+          13734
+        ],
+        [
+          10.661,
+          91.5,
+          13725
+        ],
+        [
+          10.919,
+          89.6,
+          13722
+        ],
+        [
+          11.177,
+          89.8,
+          13730
+        ],
+        [
+          11.432,
+          89.6,
+          13736
+        ],
+        [
+          11.692,
+          92.9,
+          13721
+        ],
+        [
+          11.95,
+          95.8,
+          13736
+        ],
+        [
+          12.204,
+          98.5,
+          13748
+        ],
+        [
+          12.464,
+          95.3,
+          13761
+        ],
+        [
+          12.726,
+          96.3,
+          13801
+        ],
+        [
+          12.988,
+          96.4,
+          13829
+        ],
+        [
+          13.254,
+          94.6,
+          13844
+        ],
+        [
+          13.505,
+          92.4,
+          13849
+        ],
+        [
+          13.767,
+          93.6,
+          13873
+        ],
+        [
+          14.032,
+          94.9,
+          13910
+        ],
+        [
+          14.288,
+          98.9,
+          13928
+        ],
+        [
+          14.542,
+          95.3,
+          13946
+        ],
+        [
+          14.797,
+          93.2,
+          13942
+        ],
+        [
+          15.063,
+          92.5,
+          13947
+        ],
+        [
+          15.317,
+          93.8,
+          13983
+        ],
+        [
+          15.579,
+          89.9,
+          14004
+        ],
+        [
+          15.835,
+          95.9,
+          14020
+        ],
+        [
+          16.094,
+          93.2,
+          14030
+        ],
+        [
+          16.349,
+          83.1,
+          14033
+        ]
+      ],
+      "gpu": [
+        [
+          0.088,
+          9.0,
+          281.0
+        ],
+        [
+          0.343,
+          8.0,
+          261.0
+        ],
+        [
+          0.594,
+          8.0,
+          261.0
+        ],
+        [
+          0.846,
+          7.0,
+          251.0
+        ],
+        [
+          1.106,
+          7.0,
+          238.0
+        ],
+        [
+          1.363,
+          11.0,
+          227.0
+        ],
+        [
+          1.629,
+          11.0,
+          227.0
+        ],
+        [
+          1.887,
+          7.0,
+          225.0
+        ],
+        [
+          2.141,
+          7.0,
+          224.0
+        ],
+        [
+          2.392,
+          4.0,
+          224.0
+        ],
+        [
+          2.655,
+          4.0,
+          224.0
+        ],
+        [
+          2.906,
+          0.0,
+          224.0
+        ],
+        [
+          3.165,
+          0.0,
+          224.0
+        ],
+        [
+          3.416,
+          0.0,
+          240.0
+        ],
+        [
+          3.672,
+          0.0,
+          293.0
+        ],
+        [
+          3.928,
+          4.0,
+          317.0
+        ],
+        [
+          4.185,
+          4.0,
+          268.0
+        ],
+        [
+          4.448,
+          2.0,
+          269.0
+        ],
+        [
+          4.705,
+          2.0,
+          268.0
+        ],
+        [
+          4.961,
+          1.0,
+          279.0
+        ],
+        [
+          5.212,
+          1.0,
+          299.0
+        ],
+        [
+          5.469,
+          8.0,
+          291.0
+        ],
+        [
+          5.727,
+          8.0,
+          291.0
+        ],
+        [
+          5.982,
+          6.0,
+          293.0
+        ],
+        [
+          6.241,
+          16.0,
+          301.0
+        ],
+        [
+          6.495,
+          16.0,
+          300.0
+        ],
+        [
+          6.755,
+          13.0,
+          292.0
+        ],
+        [
+          7.012,
+          13.0,
+          292.0
+        ],
+        [
+          7.275,
+          13.0,
+          292.0
+        ],
+        [
+          7.538,
+          13.0,
+          283.0
+        ],
+        [
+          7.802,
+          19.0,
+          283.0
+        ],
+        [
+          8.055,
+          19.0,
+          291.0
+        ],
+        [
+          8.339,
+          19.0,
+          291.0
+        ],
+        [
+          8.575,
+          19.0,
+          258.0
+        ],
+        [
+          8.836,
+          19.0,
+          234.0
+        ],
+        [
+          9.101,
+          19.0,
+          224.0
+        ],
+        [
+          9.364,
+          20.0,
+          223.0
+        ],
+        [
+          9.624,
+          20.0,
+          217.0
+        ],
+        [
+          9.886,
+          22.0,
+          185.0
+        ],
+        [
+          10.141,
+          22.0,
+          171.0
+        ],
+        [
+          10.396,
+          23.0,
+          170.0
+        ],
+        [
+          10.645,
+          23.0,
+          170.0
+        ],
+        [
+          10.906,
+          19.0,
+          170.0
+        ],
+        [
+          11.163,
+          19.0,
+          177.0
+        ],
+        [
+          11.419,
+          55.0,
+          176.0
+        ],
+        [
+          11.677,
+          55.0,
+          176.0
+        ],
+        [
+          11.943,
+          33.0,
+          176.0
+        ],
+        [
+          12.194,
+          33.0,
+          177.0
+        ],
+        [
+          12.45,
+          17.0,
+          212.0
+        ],
+        [
+          12.701,
+          17.0,
+          220.0
+        ],
+        [
+          12.962,
+          28.0,
+          259.0
+        ],
+        [
+          13.214,
+          28.0,
+          251.0
+        ],
+        [
+          13.475,
+          35.0,
+          244.0
+        ],
+        [
+          13.735,
+          35.0,
+          244.0
+        ],
+        [
+          14.0,
+          15.0,
+          240.0
+        ],
+        [
+          14.262,
+          17.0,
+          240.0
+        ],
+        [
+          14.526,
+          17.0,
+          249.0
+        ],
+        [
+          14.784,
+          17.0,
+          240.0
+        ],
+        [
+          15.047,
+          17.0,
+          239.0
+        ],
+        [
+          15.303,
+          9.0,
+          239.0
+        ],
+        [
+          15.564,
+          9.0,
+          260.0
+        ],
+        [
+          15.814,
+          63.0,
+          379.0
+        ],
+        [
+          16.066,
+          63.0,
+          366.0
+        ],
+        [
+          16.321,
+          6.0,
+          366.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00051,
+          "task": 12,
+          "latency_ms": 1538.335,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data. The transaction consists of a series of atomic operations, which are performed in a specific order and with a specific sequence. Each operation is either a SELECT, INSERT, UPDATE, or DELETE operation, and",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 108.624,
+          "itl_ms": 22.678,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.53902,
+          "task": 2,
+          "latency_ms": 246.552,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 166.703,
+          "itl_ms": 18.143,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.78578,
+          "task": 4,
+          "latency_ms": 375.578,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 185.696,
+          "itl_ms": 14.133,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.16153,
+          "task": 14,
+          "latency_ms": 1140.381,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By using a CDN",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 128.114,
+          "itl_ms": 16.053,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 3.30209,
+          "task": 5,
+          "latency_ms": 353.276,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 230.279,
+          "itl_ms": 18.513,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.6555,
+          "task": 3,
+          "latency_ms": 146.073,
+          "text": "amber",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 124.938,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.80172,
+          "task": 1,
+          "latency_ms": 202.408,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 106.489,
+          "itl_ms": 24.479,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.00434,
+          "task": 13,
+          "latency_ms": 2067.584,
+          "text": "A queue and a stack are both data structures that are used to store and manage data. However, they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that allows elements to be added to the end and removed from the beginning. It is a Last In, First Out (",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 141.79,
+          "itl_ms": 30.558,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 6.07208,
+          "task": 2,
+          "latency_ms": 215.289,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 123.706,
+          "itl_ms": 20.557,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 6.28752,
+          "task": 6,
+          "latency_ms": 497.895,
+          "text": "The French word 'rouge' translates to 'red' in English.",
+          "tokens": 16,
+          "prompt_tokens": 53,
+          "ttft_ms": 143.648,
+          "itl_ms": 22.445,
+          "chunks": 15,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 6.78558,
+          "task": 15,
+          "latency_ms": 1128.847,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By automating tests, developers can save time and effort by reducing the need for manual testing and debugging. Automated tests also help to catch errors early in the development process, which can prevent",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 102.842,
+          "itl_ms": 16.275,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 7.9146,
+          "task": 14,
+          "latency_ms": 1022.269,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By using a CDN",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 22.531,
+          "itl_ms": 15.844,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 8.93734,
+          "task": 13,
+          "latency_ms": 1008.613,
+          "text": "A queue and a stack are both data structures that are used to store and manage data. However, they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that allows elements to be added to the end and removed from the beginning. It is a Last In, First Out (",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 21.676,
+          "itl_ms": 15.646,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 9.94612,
+          "task": 8,
+          "latency_ms": 316.888,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 125.646,
+          "itl_ms": 14.508,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 10.26317,
+          "task": 10,
+          "latency_ms": 125.938,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 72.698,
+          "itl_ms": 12.066,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 10.38926,
+          "task": 5,
+          "latency_ms": 233.015,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 147.068,
+          "itl_ms": 13.877,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 10.62241,
+          "task": 3,
+          "latency_ms": 125.967,
+          "text": "amber",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 107.884,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 10.74861,
+          "task": 4,
+          "latency_ms": 363.299,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 145.8,
+          "itl_ms": 16.423,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 11.11207,
+          "task": 0,
+          "latency_ms": 258.459,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 156.38,
+          "itl_ms": 14.111,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 11.37068,
+          "task": 9,
+          "latency_ms": 147.794,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 90.184,
+          "itl_ms": 13.001,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 11.51861,
+          "task": 1,
+          "latency_ms": 162.517,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 100.003,
+          "itl_ms": 13.575,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 11.68135,
+          "task": 8,
+          "latency_ms": 396.971,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 122.029,
+          "itl_ms": 21.082,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 12.07848,
+          "task": 15,
+          "latency_ms": 1192.596,
+          "text": "Automated tests are a crucial aspect of software development and testing. They allow developers to quickly and easily identify and fix bugs, improve code quality, and ensure that the software meets the desired specifications. Automated tests can be written in various programming languages and frameworks, making it easy to integrate and run tests across different projects. They",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 21.337,
+          "itl_ms": 18.582,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 13.27129,
+          "task": 11,
+          "latency_ms": 274.148,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 191.45,
+          "itl_ms": 12.962,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 13.54557,
+          "task": 0,
+          "latency_ms": 274.192,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 164.97,
+          "itl_ms": 13.972,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 13.81991,
+          "task": 7,
+          "latency_ms": 217.749,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 120.375,
+          "itl_ms": 20.655,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 14.0378,
+          "task": 6,
+          "latency_ms": 415.775,
+          "text": "The French word 'rouge' translates to 'red' in English.",
+          "tokens": 16,
+          "prompt_tokens": 53,
+          "ttft_ms": 109.104,
+          "itl_ms": 19.357,
+          "chunks": 15,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 14.45373,
+          "task": 7,
+          "latency_ms": 170.992,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 133.09,
+          "itl_ms": 9.139,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 14.62488,
+          "task": 10,
+          "latency_ms": 113.922,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 67.446,
+          "itl_ms": 10.114,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 14.73895,
+          "task": 12,
+          "latency_ms": 1213.196,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data. The transaction consists of a series of atomic operations, which are performed in a specific order and with a specific sequence. Each operation is either a SELECT, INSERT, UPDATE, or DELETE operation, and",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 108.769,
+          "itl_ms": 17.506,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 15.95228,
+          "task": 11,
+          "latency_ms": 236.762,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 169.126,
+          "itl_ms": 10.771,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 16.18918,
+          "task": 9,
+          "latency_ms": 144.604,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 95.526,
+          "itl_ms": 11.373,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "concurrency": 2,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 11.6481,
+        "tokens": 676,
+        "tps": 58.035,
+        "rps": 2.747,
+        "correct": 10,
+        "graded": 24,
+        "usd_per_million": 1.1966,
+        "ttft_ms": {
+          "p50": 132.789,
+          "p95": 240.993,
+          "p99": 249.132
+        },
+        "itl_ms": {
+          "p50": 19.178,
+          "p95": 35.2,
+          "p99": 55.768
+        },
+        "latency_ms": {
+          "p50": 335.708,
+          "p95": 2108.513,
+          "p99": 2168.25
+        },
+        "cpu_pct": 89.8,
+        "cpu_mib": 14083,
+        "gpu_pct": 18.5,
+        "gpu_mib": 413.0
+      },
+      "host": [
+        [
+          0.258,
+          83.1,
+          14036
+        ],
+        [
+          0.512,
+          88.2,
+          14038
+        ],
+        [
+          0.766,
+          93.9,
+          14045
+        ],
+        [
+          1.025,
+          95.8,
+          14063
+        ],
+        [
+          1.28,
+          97.3,
+          14052
+        ],
+        [
+          1.536,
+          93.5,
+          14053
+        ],
+        [
+          1.801,
+          94.6,
+          14047
+        ],
+        [
+          2.057,
+          93.9,
+          14055
+        ],
+        [
+          2.321,
+          89.5,
+          14058
+        ],
+        [
+          2.575,
+          89.6,
+          14063
+        ],
+        [
+          2.829,
+          93.9,
+          14074
+        ],
+        [
+          3.095,
+          92.4,
+          14082
+        ],
+        [
+          3.366,
+          94.2,
+          14083
+        ],
+        [
+          3.62,
+          92.3,
+          14067
+        ],
+        [
+          3.873,
+          90.0,
+          14055
+        ],
+        [
+          4.129,
+          90.3,
+          14008
+        ],
+        [
+          4.383,
+          98.1,
+          14009
+        ],
+        [
+          4.642,
+          93.6,
+          13926
+        ],
+        [
+          4.906,
+          97.9,
+          13940
+        ],
+        [
+          5.168,
+          98.2,
+          13947
+        ],
+        [
+          5.457,
+          94.6,
+          13948
+        ],
+        [
+          5.721,
+          92.8,
+          13942
+        ],
+        [
+          5.975,
+          91.5,
+          13948
+        ],
+        [
+          6.241,
+          90.3,
+          13940
+        ],
+        [
+          6.506,
+          89.5,
+          13903
+        ],
+        [
+          6.767,
+          90.6,
+          13908
+        ],
+        [
+          7.024,
+          85.0,
+          13907
+        ],
+        [
+          7.29,
+          92.4,
+          13900
+        ],
+        [
+          7.553,
+          89.5,
+          13898
+        ],
+        [
+          7.811,
+          82.6,
+          13878
+        ],
+        [
+          8.065,
+          95.3,
+          13825
+        ],
+        [
+          8.325,
+          96.5,
+          13819
+        ],
+        [
+          8.581,
+          99.6,
+          13809
+        ],
+        [
+          8.847,
+          95.3,
+          13848
+        ],
+        [
+          9.103,
+          93.5,
+          13857
+        ],
+        [
+          9.359,
+          87.1,
+          13821
+        ],
+        [
+          9.612,
+          75.8,
+          13822
+        ],
+        [
+          9.87,
+          76.4,
+          13823
+        ],
+        [
+          10.13,
+          75.9,
+          13822
+        ],
+        [
+          10.395,
+          74.4,
+          13816
+        ],
+        [
+          10.654,
+          89.5,
+          13803
+        ],
+        [
+          10.912,
+          79.2,
+          13771
+        ],
+        [
+          11.166,
+          78.7,
+          13748
+        ],
+        [
+          11.427,
+          73.2,
+          13747
+        ]
+      ],
+      "gpu": [
+        [
+          0.086,
+          6.0,
+          366.0
+        ],
+        [
+          0.348,
+          6.0,
+          366.0
+        ],
+        [
+          0.605,
+          0.0,
+          402.0
+        ],
+        [
+          0.858,
+          0.0,
+          413.0
+        ],
+        [
+          1.112,
+          16.0,
+          382.0
+        ],
+        [
+          1.364,
+          16.0,
+          347.0
+        ],
+        [
+          1.614,
+          12.0,
+          330.0
+        ],
+        [
+          1.878,
+          6.0,
+          314.0
+        ],
+        [
+          2.144,
+          6.0,
+          319.0
+        ],
+        [
+          2.398,
+          5.0,
+          319.0
+        ],
+        [
+          2.655,
+          5.0,
+          331.0
+        ],
+        [
+          2.918,
+          11.0,
+          331.0
+        ],
+        [
+          3.184,
+          11.0,
+          339.0
+        ],
+        [
+          3.442,
+          27.0,
+          339.0
+        ],
+        [
+          3.696,
+          27.0,
+          331.0
+        ],
+        [
+          3.953,
+          30.0,
+          325.0
+        ],
+        [
+          4.207,
+          30.0,
+          333.0
+        ],
+        [
+          4.461,
+          20.0,
+          316.0
+        ],
+        [
+          4.716,
+          20.0,
+          316.0
+        ],
+        [
+          4.976,
+          14.0,
+          299.0
+        ],
+        [
+          5.23,
+          14.0,
+          307.0
+        ],
+        [
+          5.489,
+          11.0,
+          307.0
+        ],
+        [
+          5.755,
+          11.0,
+          300.0
+        ],
+        [
+          6.015,
+          15.0,
+          290.0
+        ],
+        [
+          6.275,
+          15.0,
+          258.0
+        ],
+        [
+          6.537,
+          16.0,
+          258.0
+        ],
+        [
+          6.798,
+          16.0,
+          258.0
+        ],
+        [
+          7.055,
+          12.0,
+          258.0
+        ],
+        [
+          7.305,
+          12.0,
+          215.0
+        ],
+        [
+          7.568,
+          28.0,
+          192.0
+        ],
+        [
+          7.828,
+          28.0,
+          189.0
+        ],
+        [
+          8.094,
+          22.0,
+          148.0
+        ],
+        [
+          8.351,
+          22.0,
+          151.0
+        ],
+        [
+          8.612,
+          30.0,
+          151.0
+        ],
+        [
+          8.872,
+          24.0,
+          151.0
+        ],
+        [
+          9.124,
+          24.0,
+          142.0
+        ],
+        [
+          9.39,
+          30.0,
+          142.0
+        ],
+        [
+          9.643,
+          30.0,
+          138.0
+        ],
+        [
+          9.898,
+          27.0,
+          134.0
+        ],
+        [
+          10.161,
+          27.0,
+          134.0
+        ],
+        [
+          10.426,
+          31.0,
+          134.0
+        ],
+        [
+          10.684,
+          31.0,
+          134.0
+        ],
+        [
+          10.943,
+          28.0,
+          134.0
+        ],
+        [
+          11.197,
+          28.0,
+          134.0
+        ],
+        [
+          11.453,
+          33.0,
+          134.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00053,
+          "task": 12,
+          "latency_ms": 2062.124,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data. The transaction consists of a series of atomic operations, which are performed in a specific order and with a specific sequence. Each operation is either a SELECT, INSERT, UPDATE, or DELETE operation, and",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 96.839,
+          "itl_ms": 31.182,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.00325,
+          "task": 2,
+          "latency_ms": 248.404,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 187.793,
+          "itl_ms": 13.176,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.2518,
+          "task": 4,
+          "latency_ms": 510.491,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 163.962,
+          "itl_ms": 26.116,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.76242,
+          "task": 14,
+          "latency_ms": 2169.616,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By using a CDN",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 76.309,
+          "itl_ms": 33.208,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.06282,
+          "task": 5,
+          "latency_ms": 302.754,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 184.654,
+          "itl_ms": 19.327,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.36571,
+          "task": 3,
+          "latency_ms": 139.568,
+          "text": "amber",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 115.654,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.50543,
+          "task": 1,
+          "latency_ms": 195.413,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 123.902,
+          "itl_ms": 16.201,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 2.70101,
+          "task": 13,
+          "latency_ms": 1968.84,
+          "text": "A queue and a stack are both data structures that are used to store and manage data. However, they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that allows elements to be added to the end and removed from the beginning. It is a Last In, First Out (",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 155.264,
+          "itl_ms": 28.775,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.93229,
+          "task": 2,
+          "latency_ms": 216.507,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 143.315,
+          "itl_ms": 17.388,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 3.14898,
+          "task": 6,
+          "latency_ms": 570.912,
+          "text": "The French word 'rouge' translates to 'red' in English.",
+          "tokens": 16,
+          "prompt_tokens": 53,
+          "ttft_ms": 181.236,
+          "itl_ms": 24.432,
+          "chunks": 15,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 3.72004,
+          "task": 15,
+          "latency_ms": 1746.44,
+          "text": "Automated tests are a crucial aspect of software development and testing. They allow developers to quickly and easily identify and fix bugs, improve code quality, and ensure that the software meets the desired specifications. Automated tests can be written in various programming languages and frameworks, making it easy to integrate and run tests across different projects. They",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 45.648,
+          "itl_ms": 26.978,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 4.67011,
+          "task": 14,
+          "latency_ms": 1709.115,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN)**: A CDN is a network of servers that store and serve content from various locations around the world. By using a CDN",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 76.295,
+          "itl_ms": 25.903,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 5.46667,
+          "task": 13,
+          "latency_ms": 1825.054,
+          "text": "A queue and a stack are both data structures that are used to store and manage data. However, they differ in their operations and the way they manage their elements.\n\nA queue is a linear data structure that allows elements to be added to the end and removed from the beginning. It is a Last In, First Out (",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 67.188,
+          "itl_ms": 27.888,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 6.37943,
+          "task": 8,
+          "latency_ms": 414.931,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 146.728,
+          "itl_ms": 20.31,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 6.79452,
+          "task": 10,
+          "latency_ms": 175.906,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 112.304,
+          "itl_ms": 14.392,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 6.97056,
+          "task": 5,
+          "latency_ms": 304.029,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 192.757,
+          "itl_ms": 18.005,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 7.27476,
+          "task": 3,
+          "latency_ms": 266.085,
+          "text": "amber",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 102.451,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 7.29188,
+          "task": 4,
+          "latency_ms": 714.191,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 249.909,
+          "itl_ms": 36.829,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 7.54115,
+          "task": 0,
+          "latency_ms": 316.734,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 179.902,
+          "itl_ms": 17.239,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 7.85805,
+          "task": 9,
+          "latency_ms": 187.985,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 125.236,
+          "itl_ms": 14.897,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 8.00644,
+          "task": 1,
+          "latency_ms": 352.142,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 132.721,
+          "itl_ms": 63.503,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 8.04619,
+          "task": 8,
+          "latency_ms": 672.609,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 247.404,
+          "itl_ms": 33.175,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 8.35874,
+          "task": 15,
+          "latency_ms": 2165.21,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By automating tests, developers can save time and effort by reducing the need for manual testing and debugging. Automated tests also help to catch errors early in the development process, which can prevent",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 157.73,
+          "itl_ms": 31.851,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 8.71898,
+          "task": 11,
+          "latency_ms": 355.423,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 235.748,
+          "itl_ms": 19.03,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 9.07455,
+          "task": 0,
+          "latency_ms": 298.818,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 177.808,
+          "itl_ms": 16.785,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 9.3735,
+          "task": 7,
+          "latency_ms": 164.732,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 124.081,
+          "itl_ms": 10.667,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 9.53837,
+          "task": 6,
+          "latency_ms": 402.193,
+          "text": "The French word 'rouge' translates to 'red' in English.",
+          "tokens": 16,
+          "prompt_tokens": 53,
+          "ttft_ms": 111.951,
+          "itl_ms": 18.04,
+          "chunks": 15,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 9.94071,
+          "task": 7,
+          "latency_ms": 176.552,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 132.857,
+          "itl_ms": 10.744,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 10.1174,
+          "task": 10,
+          "latency_ms": 158.336,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 100.245,
+          "itl_ms": 13.198,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 10.27597,
+          "task": 12,
+          "latency_ms": 1371.883,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data. The transaction consists of a set of operations that are executed in a specific order, and if all the operations are successful, the transaction is considered to have been completed. If any of the operations fail",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 128.209,
+          "itl_ms": 19.734,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 10.52411,
+          "task": 11,
+          "latency_ms": 319.275,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 219.39,
+          "itl_ms": 15.851,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 10.84358,
+          "task": 9,
+          "latency_ms": 177.227,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 115.889,
+          "itl_ms": 13.756,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "summary": {
+        "success": 32,
+        "requests": 32,
+        "seconds": 9.2198,
+        "tokens": 676,
+        "tps": 73.321,
+        "rps": 3.471,
+        "correct": 10,
+        "graded": 24,
+        "usd_per_million": 0.9471,
+        "ttft_ms": {
+          "p50": 161.481,
+          "p95": 257.031,
+          "p99": 365.943
+        },
+        "itl_ms": {
+          "p50": 40.59,
+          "p95": 64.947,
+          "p99": 67.265
+        },
+        "latency_ms": {
+          "p50": 502.044,
+          "p95": 3124.726,
+          "p99": 3307.469
+        },
+        "cpu_pct": 86.3,
+        "cpu_mib": 13821,
+        "gpu_pct": 30.9,
+        "gpu_mib": 173.0
+      },
+      "host": [
+        [
+          0.259,
+          80.8,
+          13751
+        ],
+        [
+          0.52,
+          79.6,
+          13750
+        ],
+        [
+          0.786,
+          85.6,
+          13748
+        ],
+        [
+          1.044,
+          86.9,
+          13768
+        ],
+        [
+          1.308,
+          83.9,
+          13761
+        ],
+        [
+          1.573,
+          73.5,
+          13758
+        ],
+        [
+          1.828,
+          76.3,
+          13755
+        ],
+        [
+          2.087,
+          89.8,
+          13763
+        ],
+        [
+          2.35,
+          98.6,
+          13792
+        ],
+        [
+          2.614,
+          89.0,
+          13809
+        ],
+        [
+          2.868,
+          86.5,
+          13810
+        ],
+        [
+          3.13,
+          88.5,
+          13740
+        ],
+        [
+          3.397,
+          86.7,
+          13739
+        ],
+        [
+          3.649,
+          88.4,
+          13725
+        ],
+        [
+          3.909,
+          87.6,
+          13728
+        ],
+        [
+          4.171,
+          89.1,
+          13720
+        ],
+        [
+          4.425,
+          88.8,
+          13720
+        ],
+        [
+          4.688,
+          89.6,
+          13721
+        ],
+        [
+          4.953,
+          88.8,
+          13732
+        ],
+        [
+          5.208,
+          91.3,
+          13726
+        ],
+        [
+          5.461,
+          89.7,
+          13723
+        ],
+        [
+          5.717,
+          88.9,
+          13722
+        ],
+        [
+          5.969,
+          90.7,
+          13723
+        ],
+        [
+          6.234,
+          87.1,
+          13726
+        ],
+        [
+          6.493,
+          84.1,
+          13729
+        ],
+        [
+          6.758,
+          91.3,
+          13733
+        ],
+        [
+          7.02,
+          93.1,
+          13792
+        ],
+        [
+          7.288,
+          87.7,
+          13821
+        ],
+        [
+          7.553,
+          80.1,
+          13818
+        ],
+        [
+          7.815,
+          83.7,
+          13801
+        ],
+        [
+          8.073,
+          84.2,
+          13800
+        ],
+        [
+          8.337,
+          84.1,
+          13794
+        ],
+        [
+          8.59,
+          76.6,
+          13804
+        ],
+        [
+          8.855,
+          78.8,
+          13804
+        ],
+        [
+          9.109,
+          90.0,
+          13807
+        ]
+      ],
+      "gpu": [
+        [
+          0.071,
+          33.0,
+          134.0
+        ],
+        [
+          0.323,
+          25.0,
+          134.0
+        ],
+        [
+          0.579,
+          25.0,
+          134.0
+        ],
+        [
+          0.832,
+          33.0,
+          134.0
+        ],
+        [
+          1.089,
+          33.0,
+          134.0
+        ],
+        [
+          1.341,
+          25.0,
+          134.0
+        ],
+        [
+          1.604,
+          25.0,
+          134.0
+        ],
+        [
+          1.859,
+          34.0,
+          134.0
+        ],
+        [
+          2.119,
+          34.0,
+          147.0
+        ],
+        [
+          2.38,
+          25.0,
+          147.0
+        ],
+        [
+          2.646,
+          25.0,
+          139.0
+        ],
+        [
+          2.899,
+          33.0,
+          148.0
+        ],
+        [
+          3.152,
+          33.0,
+          147.0
+        ],
+        [
+          3.413,
+          25.0,
+          147.0
+        ],
+        [
+          3.664,
+          25.0,
+          147.0
+        ],
+        [
+          3.923,
+          41.0,
+          147.0
+        ],
+        [
+          4.186,
+          41.0,
+          138.0
+        ],
+        [
+          4.441,
+          25.0,
+          139.0
+        ],
+        [
+          4.703,
+          28.0,
+          147.0
+        ],
+        [
+          4.955,
+          28.0,
+          147.0
+        ],
+        [
+          5.211,
+          34.0,
+          147.0
+        ],
+        [
+          5.463,
+          34.0,
+          147.0
+        ],
+        [
+          5.719,
+          28.0,
+          147.0
+        ],
+        [
+          5.969,
+          28.0,
+          139.0
+        ],
+        [
+          6.238,
+          26.0,
+          139.0
+        ],
+        [
+          6.496,
+          26.0,
+          139.0
+        ],
+        [
+          6.759,
+          41.0,
+          147.0
+        ],
+        [
+          7.024,
+          41.0,
+          173.0
+        ],
+        [
+          7.273,
+          64.0,
+          173.0
+        ],
+        [
+          7.532,
+          64.0,
+          173.0
+        ],
+        [
+          7.785,
+          14.0,
+          156.0
+        ],
+        [
+          8.048,
+          14.0,
+          139.0
+        ],
+        [
+          8.307,
+          16.0,
+          139.0
+        ],
+        [
+          8.561,
+          16.0,
+          165.0
+        ],
+        [
+          8.826,
+          36.0,
+          165.0
+        ],
+        [
+          9.079,
+          36.0,
+          156.0
+        ]
+      ],
+      "rows": [
+        {
+          "start_s": 0.00042,
+          "task": 12,
+          "latency_ms": 2947.36,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of data in a database system. The transaction consists of a set of operations that are executed in a specific order, and if all the operations are successful, the transaction is considered to have been completed. If any",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 239.819,
+          "itl_ms": 42.962,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.00175,
+          "task": 2,
+          "latency_ms": 338.211,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 238.339,
+          "itl_ms": 22.348,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.00429,
+          "task": 4,
+          "latency_ms": 855.857,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 236.729,
+          "itl_ms": 41.845,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.00711,
+          "task": 14,
+          "latency_ms": 2976.971,
+          "text": "Reducing API latency is crucial for ensuring that applications can respond quickly to user requests. Here are five strategies to help you achieve this:\n\n1. **Implementing a Content Delivery Network (CDN):** A CDN is a network of servers that store and serve content from various locations around the world. By using a CDN",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 269.754,
+          "itl_ms": 42.961,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 0.34012,
+          "task": 5,
+          "latency_ms": 366.715,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 197.105,
+          "itl_ms": 27.175,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.70698,
+          "task": 3,
+          "latency_ms": 193.225,
+          "text": "amber",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 151.916,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 0.8603,
+          "task": 1,
+          "latency_ms": 304.19,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 164.379,
+          "itl_ms": 32.86,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 0.90039,
+          "task": 13,
+          "latency_ms": 2673.064,
+          "text": "A queue and a stack are both data structures that store elements in a specific order, but they differ in their operations and properties.\n\nA queue is a linear data structure that allows elements to be added to the end and removed from the beginning. It is a Last In, First Out (LIFO) data structure, meaning",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 188.212,
+          "itl_ms": 39.43,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 1.16466,
+          "task": 2,
+          "latency_ms": 255.008,
+          "text": "429",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 154.68,
+          "itl_ms": 21.929,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 1.41983,
+          "task": 6,
+          "latency_ms": 643.71,
+          "text": "The French word 'rouge' translates to 'red' in English.",
+          "tokens": 16,
+          "prompt_tokens": 53,
+          "ttft_ms": 145.737,
+          "itl_ms": 30.764,
+          "chunks": 15,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 2.06382,
+          "task": 15,
+          "latency_ms": 2798.721,
+          "text": "Automated tests are a crucial aspect of software development and testing. They allow developers to quickly and easily identify and fix bugs, improve code quality, and ensure that the software meets the desired specifications. Automated tests can be written in various programming languages and frameworks, making it easy to integrate with existing development processes. They can also",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 100.607,
+          "itl_ms": 42.809,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.94794,
+          "task": 14,
+          "latency_ms": 3308.436,
+          "text": "Reducing API latency is crucial for applications that rely on real-time data processing, such as streaming services, IoT devices, and real-time analytics. Here are five strategies to help you reduce API latency:\n\n1. **Implementing Caching**: Caching is a technique where you store frequently accessed data in memory to reduce the",
+          "tokens": 64,
+          "prompt_tokens": 41,
+          "ttft_ms": 80.046,
+          "itl_ms": 51.232,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 2.98432,
+          "task": 13,
+          "latency_ms": 3305.316,
+          "text": "A queue and a stack are both data structures used to store and manage elements, but they differ in their operations and properties.\n\nA queue is a linear data structure that allows elements to be added to the end and removed from the beginning. It is a Last In, First Out (LIFO) data structure, meaning that",
+          "tokens": 64,
+          "prompt_tokens": 43,
+          "ttft_ms": 171.635,
+          "itl_ms": 49.73,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 3.57367,
+          "task": 8,
+          "latency_ms": 639.622,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 200.729,
+          "itl_ms": 33.576,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.21346,
+          "task": 10,
+          "latency_ms": 255.881,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 148.084,
+          "itl_ms": 24.0,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 4.4695,
+          "task": 5,
+          "latency_ms": 395.287,
+          "text": "b: 13",
+          "tokens": 6,
+          "prompt_tokens": 63,
+          "ttft_ms": 219.575,
+          "itl_ms": 27.742,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.86271,
+          "task": 3,
+          "latency_ms": 128.002,
+          "text": "white",
+          "tokens": 2,
+          "prompt_tokens": 53,
+          "ttft_ms": 93.445,
+          "itl_ms": null,
+          "chunks": 1,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.86495,
+          "task": 4,
+          "latency_ms": 740.775,
+          "text": "22, 17, 9, 4",
+          "tokens": 13,
+          "prompt_tokens": 63,
+          "ttft_ms": 92.607,
+          "itl_ms": 50.815,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 4.99092,
+          "task": 0,
+          "latency_ms": 424.585,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 208.378,
+          "itl_ms": 29.968,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 5.41568,
+          "task": 9,
+          "latency_ms": 353.713,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 150.771,
+          "itl_ms": 25.514,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 5.60594,
+          "task": 1,
+          "latency_ms": 384.855,
+          "text": "136",
+          "tokens": 4,
+          "prompt_tokens": 52,
+          "ttft_ms": 164.579,
+          "itl_ms": 60.361,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 5.76956,
+          "task": 8,
+          "latency_ms": 1029.05,
+          "text": "9.11 is larger than 9.8.",
+          "tokens": 13,
+          "prompt_tokens": 57,
+          "ttft_ms": 181.444,
+          "itl_ms": 67.593,
+          "chunks": 12,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 5.99095,
+          "task": 15,
+          "latency_ms": 2916.603,
+          "text": "Automated tests are essential for software development and testing because they provide a systematic and efficient way to ensure that code is working as intended. By running automated tests, developers can catch and fix bugs early in the development process, which can save time and money in the long run. Automated tests also help to improve the quality of",
+          "tokens": 64,
+          "prompt_tokens": 38,
+          "ttft_ms": 158.583,
+          "itl_ms": 43.758,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 6.25654,
+          "task": 11,
+          "latency_ms": 579.503,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 227.016,
+          "itl_ms": 63.096,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 6.28979,
+          "task": 0,
+          "latency_ms": 794.574,
+          "text": "INC-7342",
+          "tokens": 7,
+          "prompt_tokens": 61,
+          "ttft_ms": 409.159,
+          "itl_ms": 41.749,
+          "chunks": 6,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 6.79877,
+          "task": 7,
+          "latency_ms": 323.759,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 149.822,
+          "itl_ms": 66.462,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 6.83617,
+          "task": 6,
+          "latency_ms": 980.003,
+          "text": "The French word 'rouge' translates to 'red' in English.",
+          "tokens": 16,
+          "prompt_tokens": 53,
+          "ttft_ms": 246.622,
+          "itl_ms": 41.884,
+          "chunks": 15,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 7.08459,
+          "task": 7,
+          "latency_ms": 213.829,
+          "text": "25",
+          "tokens": 3,
+          "prompt_tokens": 54,
+          "ttft_ms": 78.715,
+          "itl_ms": 50.286,
+          "chunks": 2,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 7.12269,
+          "task": 10,
+          "latency_ms": 325.281,
+          "text": "Structured Query Language",
+          "tokens": 4,
+          "prompt_tokens": 48,
+          "ttft_ms": 144.143,
+          "itl_ms": 21.757,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        },
+        {
+          "start_s": 7.29857,
+          "task": 12,
+          "latency_ms": 1920.85,
+          "text": "A database transaction is a series of operations that are executed together in a coordinated manner to ensure the integrity and consistency of the data in a database. The transaction consists of a series of atomic operations, which are performed in a specific order and with a specific sequence. Each operation is either a SELECT, INSERT, UPDATE, or",
+          "tokens": 64,
+          "prompt_tokens": 40,
+          "ttft_ms": 147.416,
+          "itl_ms": 28.137,
+          "chunks": 64,
+          "finish": "length",
+          "correct": null
+        },
+        {
+          "start_s": 7.44813,
+          "task": 11,
+          "latency_ms": 231.975,
+          "text": "17:25",
+          "tokens": 6,
+          "prompt_tokens": 68,
+          "ttft_ms": 66.082,
+          "itl_ms": 26.79,
+          "chunks": 5,
+          "finish": "stop",
+          "correct": false
+        },
+        {
+          "start_s": 7.68024,
+          "task": 9,
+          "latency_ms": 243.097,
+          "text": "420",
+          "tokens": 4,
+          "prompt_tokens": 51,
+          "ttft_ms": 136.962,
+          "itl_ms": 23.144,
+          "chunks": 3,
+          "finish": "stop",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

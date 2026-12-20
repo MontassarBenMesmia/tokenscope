@@ -15,7 +15,7 @@ jobs:
       - run: docker compose config --quiet && docker build -t tokenscope .
       - run: |
           docker run -d --rm -p 127.0.0.1:8088:8080 tokenscope
-          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8088/runs.json
+          curl -fsS --retry 5 --retry-all-errors http://127.0.0.1:8088/runs.json
           python bundle.py
       - uses: actions/upload-pages-artifact@v3
         with:
