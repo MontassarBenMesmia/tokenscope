@@ -1,0 +1,66 @@
+[
+  [
+    "Extract the incident code from 'disk warning INC-7342 on node 6'.",
+    "INC-7342"
+  ],
+  [
+    "What is 17 multiplied by 8?",
+    "136"
+  ],
+  [
+    "Which HTTP status code means Too Many Requests?",
+    "429"
+  ],
+  [
+    "Return the third word of 'amber blue green white'.",
+    "green"
+  ],
+  [
+    "Sort 17, 4, 22, 9 ascending. Use commas without spaces.",
+    "4,9,17,22"
+  ],
+  [
+    "Return the value of b in {\"a\":8,\"b\":13,\"c\":21}.",
+    "13"
+  ],
+  [
+    "Translate the French word 'rouge' to English.",
+    "red"
+  ],
+  [
+    "What is binary 10110 in decimal?",
+    "22"
+  ],
+  [
+    "Which is larger, 9.11 or 9.8?",
+    "9.8"
+  ],
+  [
+    "How many seconds are in 7 minutes?",
+    "420"
+  ],
+  [
+    "What does SQL stand for?",
+    "Structured Query Language"
+  ],
+  [
+    "A task starts at 08:50 and lasts 35 minutes. Give the end time in HH:MM.",
+    "09:25"
+  ],
+  [
+    "Explain in four sentences how a database transaction works.",
+    null
+  ],
+  [
+    "Explain the difference between a queue and a stack using an example.",
+    null
+  ],
+  [
+    "List five ways to reduce API latency and explain each one.",
+    null
+  ],
+  [
+    "Write a paragraph explaining why automated tests matter.",
+    null
+  ]
+]
